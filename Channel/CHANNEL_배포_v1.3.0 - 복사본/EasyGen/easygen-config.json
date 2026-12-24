@@ -1,0 +1,12 @@
+{
+  "port": 8191,
+  "comfyUrl": "auto",
+  "checkpoint": "",
+  "steps": 25,
+  "cfg": 3,
+  "sampler": "dpmpp_2m",
+  "scheduler": "karras",
+  "width": 832,
+  "height": 1216,
+  "clipSkip": 2
+}
