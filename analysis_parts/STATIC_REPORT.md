@@ -1,15 +1,15 @@
-# Wayward_MOD_v2.107 전체 소스 구조 분석
+# index 전체 소스 구조 분석
 
 ## 원본
-- SHA-256: c03d60f6814909000eb27bfce23db3467f749cfb2c6cdd083cd2a40e80854d76
-- UTF-8 bytes: 7,399,245
-- characters: 5,630,327
-- lines: 6,808
-- max single line: 2,468,306 chars (line 5044)
+- SHA-256: 9f7fcec996cfcf63b000a0c298ea668c6b1c45da2d19e8e54e56fbc1bb68a4f6
+- UTF-8 bytes: 5,796,512
+- characters: 4,843,870
+- lines: 1,179
+- max single line: 657,209 chars (line 94)
 
 ## UI HTML
-- body chars: 30
-- UI HTML chars after removing script/style: 30
+- body chars: 193
+- UI HTML chars after removing script/style: 193
 - id count: 1
 - duplicate id count: 0
 - class tokens: 0
@@ -17,11 +17,14 @@
 
 ### HTML tags
 - div: 1
+- noscript: 1
+- p: 1
+- a: 1
 
 ## CSS
-- style blocks: 5
-- CSS chars: 96,537
-- CSS rule candidates: 1,259
+- style blocks: 1
+- CSS chars: 75,319
+- CSS rule candidates: 1,186
 
 ### media queries
 - (min-width:640px)
@@ -31,96 +34,102 @@
 - (min-width:1536px)
 - (max-width:1023px)
 - (max-width:1023px)
+- (max-width:1023px)
+- (max-width:1023px)
 - (min-width:640px)
+- (min-width:768px)
 - (min-width:1024px)
 - (min-width:1280px)
 - (min-width:1400px)
 - (min-width:1600px)
 - (min-width:1920px)
-- (min-width:640px)
-- (min-width:640px)
 
 ### common properties
-- background-color: 281
-- color: 269
-- border-color: 128
-- --tw-text-opacity: 88
-- --tw-bg-opacity: 77
-- --tw-border-opacity: 64
-- width: 37
+- background-color: 212
+- color: 132
+- border-color: 105
+- --tw-text-opacity: 95
+- --tw-bg-opacity: 83
+- --tw-border-opacity: 70
+- width: 52
 - font-size: 36
-- hover: 36
-- padding-right: 30
-- padding-left: 27
-- padding-top: 27
-- display: 25
-- margin-top: 25
-- padding-bottom: 25
-- height: 24
-- max-width: 24
+- padding-right: 36
+- max-width: 35
+- padding-left: 34
+- height: 33
+- display: 31
+- padding-top: 30
+- margin-top: 28
+- padding-bottom: 27
+- padding: 26
+- opacity: 25
+- --tw-shadow: 24
 - margin-bottom: 23
-- padding: 22
-- opacity: 21
+- min-width: 21
 - line-height: 20
-- --tw-shadow: 19
-- min-width: 19
-- box-shadow: 16
+- box-shadow: 17
+- border-radius: 17
+- margin-right: 17
 - border-left-color: 16
-- background: 16
-- gap: 15
-- grid-template-columns: 14
-- border-radius: 13
-- margin-left: 13
-- margin-right: 12
-- top: 11
-- max-height: 11
-- min-height: 11
+- margin-left: 14
+- min-height: 14
+- grid-template-columns: 13
+- --tw-shadow-color: 13
+- max-height: 12
+- transform: 12
+- gap: 12
+- --tw-shadow-colored: 11
+- cursor: 11
+- --tw-gradient-to: 11
 - --tw-ring-color: 10
-- --tw-shadow-color: 10
-- --tw-shadow-colored: 9
-- transform: 9
-- position: 8
+- top: 10
+- transition-duration: 9
+- right: 9
+- -moz-column-gap: 9
+- column-gap: 9
+- background: 9
+- border-width: 8
+- margin: 8
+- font-weight: 8
 - bottom: 8
-- cursor: 8
-- right: 8
 - --tw-space-y-reverse: 8
-- transition-duration: 8
 - --tw-ring-offset-shadow: 7
 - --tw-ring-shadow: 7
-- font-weight: 7
-- z-index: 7
-- -moz-column-gap: 7
-- column-gap: 7
+- position: 7
+- letter-spacing: 7
+- transition-timing-function: 7
 - --tw-ring-opacity: 7
-- disabled: 7
-- border-width: 6
-- font-family: 6
-- margin: 6
+- -webkit-appearance: 6
+- transition-property: 6
+- z-index: 6
 - align-items: 6
-- transition-timing-function: 6
+- border-bottom-width: 6
+- --tw-gradient-from: 6
+- --tw-gradient-stops: 6
 - --tw-scale-x: 5
 - --tw-scale-y: 5
+- font-family: 5
 - border-top-width: 5
 - vertical-align: 5
-- letter-spacing: 5
 - text-transform: 5
 - input: 5
 - left: 5
-- justify-content: 5
-- border-bottom-width: 5
-- transition-property: 5
-- --wm-accent: 5
-- --wm-focus: 5
-- -webkit-appearance: 4
+- border-right-width: 5
+- filter: 5
+- --tw-translate-y: 4
 - outline: 4
-- outline-offset: 4
 - overflow: 4
 - visibility: 4
-- border-right-width: 4
+- justify-content: 4
 - border-left-width: 4
-- filter: 4
-- --tw-translate-y: 3
-- --tw-ordinal: 3
+- white-space: 4
+- border-bottom-right-radius: 4
+- border-top-right-radius: 4
+- text-decoration-line: 4
+- fate-slider: 4
+- hover: 4
+- --tw-translate-x: 3
+- --tw-rotate: 3
 - --tw-numeric-spacing: 3
 - --tw-ring-offset-width: 3
 - --tw-ring-offset-color: 3
@@ -131,22 +140,16 @@
 - font-feature-settings: 3
 - font-variation-settings: 3
 - background-image: 3
+- outline-offset: 3
 - resize: 3
 - grid-column: 3
-- aspect-ratio: 3
+- flex: 3
 - flex-shrink: 3
-- animation: 3
-- row-gap: 3
-- align-self: 3
-- white-space: 3
-- border-top-right-radius: 3
-- --tw-gradient-to: 3
 
 ### largest CSS rules
 - [style 1] *,:before,:after => --tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width: 0px;--tw-ring-off
 - [style 1] ::backdrop => --tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width: 0px;--tw-ring-off
 - [style 1] .backdrop-blur-sm => --tw-backdrop-blur: blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdro
-- [style 4] #ko-theme-popover => position:absolute;top:calc(100% + 5px);right:0;z-index:100010;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;width:min(235px,calc(100vw - 12px));padding:9px;background:var(--wm-bg900);color:var(--wm-text100);border:1px solid var(--wm-bg600);border-radius:9px;box-shadow:0 12px 30px #0008
 - [style 1] .ring => --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000)
 - [style 1] .ring-1 => --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000)
 - [style 1] .ring-2 => --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000)
@@ -158,20 +161,25 @@
 - [style 1] .shadow-md => --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);--tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
 - [style 1] .shadow => --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / .1), 0 1px 2px -1px rgb(0 0 0 / .1);--tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
 - [style 1] html,:host => line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent
-- [style 4] /* v2.102: device-only UI themes. Default does not override the original design. */ body => --wm-bg950:#0c0a09;--wm-bg900:#1c1917;--wm-bg800:#292524;--wm-bg700:#44403c;--wm-bg600:#57534e;--wm-text100:#f5f5f4;--wm-text200:#e7e5e4;--wm-text300:#d6d3d1;--wm-text400:#a8a29e;--wm-text500:#78716c;--wm-accent:#fbbf24;--wm-focus:#f59e0b
-- [style 4] body[data-wayward-theme="ivory"] => --wm-bg950:#d4d8da;--wm-bg900:#e2e5e6;--wm-bg800:#d8dddf;--wm-bg700:#d2d8da;--wm-bg600:#adb7bb;--wm-text100:#293236;--wm-text200:#303b40;--wm-text300:#414e54;--wm-text400:#515e64;--wm-text500:#526066;--wm-accent:#805022;--wm-focus:#875828
-- [style 4] body[data-wayward-theme="charcoal"] => --wm-bg950:#090c0f;--wm-bg900:#12171b;--wm-bg800:#1d2429;--wm-bg700:#2c363e;--wm-bg600:#41505a;--wm-text100:#f2f5f5;--wm-text200:#e1e9e9;--wm-text300:#cbd6d8;--wm-text400:#a6b5b9;--wm-text500:#8799a0;--wm-accent:#e8b974;--wm-focus:#d69b53
-- [style 4] body[data-wayward-theme="midnight"] => --wm-bg950:#071020;--wm-bg900:#0d1930;--wm-bg800:#182644;--wm-bg700:#283a5d;--wm-bg600:#41577d;--wm-text100:#eef4ff;--wm-text200:#dce7fa;--wm-text300:#bdcfea;--wm-text400:#98b0d5;--wm-text500:#839ec7;--wm-accent:#99c5ff;--wm-focus:#78b2ff
-- [style 4] body[data-wayward-theme="sage"] => --wm-bg950:#0b1917;--wm-bg900:#10221f;--wm-bg800:#1c312b;--wm-bg700:#30473c;--wm-bg600:#496354;--wm-text100:#f1f6ee;--wm-text200:#dfeadf;--wm-text300:#c6dbc8;--wm-text400:#a6c2ab;--wm-text500:#88a791;--wm-accent:#b6df9d;--wm-focus:#94c77b
 - [style 1] .active\:scale-\[0\.98\]:active => --tw-scale-x: .98;--tw-scale-y: .98;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
 - [style 1] .group:hover .group-hover\:scale-110 => --tw-scale-x: 1.1;--tw-scale-y: 1.1;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+- [style 1] .btn => border-radius:.375rem;padding:.5rem 1rem;font-weight:500;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
 - [style 1] .disabled\:active\:scale-100:active:disabled => --tw-scale-x: 1;--tw-scale-y: 1;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
 - [style 1] body => --tw-bg-opacity: 1;background-color:rgb(26 26 26 / var(--tw-bg-opacity, 1));--tw-text-opacity: 1;color:rgb(224 224 224 / var(--tw-text-opacity, 1));font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif
 - [style 1] .transition => transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
 - [style 1] .hover\:-translate-y-0\.5:hover => --tw-translate-y: -.125rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+- [style 1] .-translate-x-1\/2 => --tw-translate-x: -50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+- [style 1] .-translate-y-1\/2 => --tw-translate-y: -50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+- [style 1] .from-emerald-500\/30 => --tw-gradient-from: rgb(16 185 129 / .3) var(--tw-gradient-from-position);--tw-gradient-to: rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+- [style 1] .from-pink-500\/30 => --tw-gradient-from: rgb(236 72 153 / .3) var(--tw-gradient-from-position);--tw-gradient-to: rgb(236 72 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+- [style 1] .from-sky-500\/30 => --tw-gradient-from: rgb(14 165 233 / .3) var(--tw-gradient-from-position);--tw-gradient-to: rgb(14 165 233 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
 - [style 1] .shadow-2xl => --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / .25);--tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
 - [style 1] .hover\:brightness-125:hover => --tw-brightness: brightness(1.25);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+- [style 1] .sm\:shadow-2xl => --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / .25);--tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
+- [style 1] .rotate-180 => --tw-rotate: 180deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+- [style 1] .from-red-500\/30 => --tw-gradient-from: rgb(239 68 68 / .3) var(--tw-gradient-from-position);--tw-gradient-to: rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
 - [style 1] .from-stone-900\/90 => --tw-gradient-from: rgb(28 25 23 / .9) var(--tw-gradient-from-position);--tw-gradient-to: rgb(28 25 23 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+- [style 1] .\!card => border-radius:.5rem;border-width:1px;--tw-border-opacity: 1;border-color:rgb(64 64 64 / var(--tw-border-opacity, 1));--tw-bg-opacity: 1;background-color:rgb(42 42 42 / var(--tw-bg-opacity, 1));padding:1rem
 - [style 1] .card => border-radius:.5rem;border-width:1px;--tw-border-opacity: 1;border-color:rgb(64 64 64 / var(--tw-border-opacity, 1));--tw-bg-opacity: 1;background-color:rgb(42 42 42 / var(--tw-bg-opacity, 1));padding:1rem
 - [style 1] .invert => --tw-invert: invert(100%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
 - [style 1] .from-black\/80 => --tw-gradient-from: rgb(0 0 0 / .8) var(--tw-gradient-from-position);--tw-gradient-to: rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
@@ -179,11 +187,12 @@
 - [style 1] .shadow-\[inset_0_2px_0_theme\(colors\.amber\.400\)\] => --tw-shadow: inset 0 2px 0 #fbbf24;--tw-shadow-colored: inset 0 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
 - [style 1] button,input,optgroup,select,textarea => font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0
 - [style 1] .transform => transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
-- [style 4] #ko-theme-popover button => display:flex;flex-direction:column;align-items:center;justify-content:start;gap:3px;min-width:0;padding:3px 0;border-radius:5px;font:10px/1.1 system-ui,'Malgun Gothic',sans-serif
+- [style 1] .\!filter => filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)!important
+- [style 1] .fate-slider::-webkit-slider-thumb => -webkit-appearance:none;-moz-appearance:none;appearance:none;width:28px;height:28px;border-radius:9999px;background:#f59e0b;border:2px solid #78350f;cursor:pointer;margin-top:-11px
 - [style 1] .filter => filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
 - [style 1] .tabular-nums => --tw-numeric-spacing: tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)
+- [style 1] .shadow-\[0_0_6px\] => --tw-shadow: 0 0 6px;--tw-shadow-colored: 0 0 6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow)
 - [style 1] .transition-colors => transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
-- [style 1] .ordinal => --tw-ordinal: ordinal;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)
 - [style 1] .divide-x>:not([hidden])~:not([hidden]) => --tw-divide-x-reverse: 0;border-right-width:calc(1px * var(--tw-divide-x-reverse));border-left-width:calc(1px * calc(1 - var(--tw-divide-x-reverse)))
 - [style 1] .divide-y>:not([hidden])~:not([hidden]) => --tw-divide-y-reverse: 0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))
 - [style 1] .space-y-0\.5>:not([hidden])~:not([hidden]) => --tw-space-y-reverse: 0;margin-top:calc(.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem * var(--tw-space-y-reverse))
@@ -193,708 +202,703 @@
 - [style 1] .space-y-3>:not([hidden])~:not([hidden]) => --tw-space-y-reverse: 0;margin-top:calc(.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem * var(--tw-space-y-reverse))
 - [style 1] .space-y-6>:not([hidden])~:not([hidden]) => --tw-space-y-reverse: 0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))
 - [style 1] .space-y-2>:not([hidden])~:not([hidden]) => --tw-space-y-reverse: 0;margin-top:calc(.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem * var(--tw-space-y-reverse))
+- [style 1] .fate-slider => -webkit-appearance:none;-moz-appearance:none;appearance:none;width:100%;height:32px;background:transparent;outline:none;touch-action:pan-y
 - [style 1] .space-y-4>:not([hidden])~:not([hidden]) => --tw-space-y-reverse: 0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))
 - [style 1] code,kbd,samp,pre => font-family:JetBrains Mono,Fira Code,Consolas,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em
-- [style 4] body[data-wayward-theme] [class~="bg-amber-900/30"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 75%,var(--wm-focus)) 30%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-900/40"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 75%,var(--wm-focus)) 40%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-900/60"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 75%,var(--wm-focus)) 60%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-950/30"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 85%,var(--wm-focus)) 30%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-950/40"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 85%,var(--wm-focus)) 40%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-950/50"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 85%,var(--wm-focus)) 50%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-950/60"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 85%,var(--wm-focus)) 60%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="hover:bg-amber-950/40"]:hover => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 85%,var(--wm-focus)) 40%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-500/90"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 0%,var(--wm-focus)) 90%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="bg-amber-700/70"] => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 0%,var(--wm-focus)) 70%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="hover:bg-amber-500/70"]:hover => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 0%,var(--wm-focus)) 70%,transparent)!important
-- [style 4] body[data-wayward-theme] [class~="hover:bg-amber-700/80"]:hover => background-color:color-mix(in srgb,color-mix(in srgb,var(--wm-bg900) 0%,var(--wm-focus)) 80%,transparent)!important
 - [style 1] .transition-transform => transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
 - [style 1] .transition-opacity => transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
+- [style 1] .fate-slider::-moz-range-thumb => width:28px;height:28px;border-radius:9999px;background:#f59e0b;border:2px solid #78350f;cursor:pointer
 - [style 1] .transition-all => transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-blue-900/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#1e40af)!important;color:#1e40af!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-emerald-700/80"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#065f46)!important;color:#065f46!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-emerald-900/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#065f46)!important;color:#065f46!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-green-950/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#166534)!important;color:#166534!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-green-950/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#166534)!important;color:#166534!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-orange-700"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9a3412)!important;color:#9a3412!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-orange-950/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9a3412)!important;color:#9a3412!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-pink-900/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9d174d)!important;color:#9d174d!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-pink-900/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9d174d)!important;color:#9d174d!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-pink-950/20"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9d174d)!important;color:#9d174d!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-pink-950/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9d174d)!important;color:#9d174d!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-700"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-800"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-900/80"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/10"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/20"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/35"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/50"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-red-950/70"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-700/80"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-800"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-900/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-900/90"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-950/25"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-950/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-950/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-950/50"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-rose-950/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-teal-900/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#115e59)!important;color:#115e59!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-violet-900/30"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-violet-900/40"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-violet-900/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-violet-950/20"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-violet-950/60"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="bg-yellow-950/25"] => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#854d0e)!important;color:#854d0e!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-emerald-700/80"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#065f46)!important;color:#065f46!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-red-700"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-red-950/40"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-red-950/70"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#991b1b)!important;color:#991b1b!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-rose-700"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-rose-700/80"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-rose-800"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-rose-950"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#9f1239)!important;color:#9f1239!important
-- [style 5] body[data-wayward-theme="ivory"] [class~="hover:bg-violet-900/70"]:hover => background-color:color-mix(in srgb,var(--wm-bg900) 92%,#5b21b6)!important;color:#5b21b6!important
-- [style 4] #ko-theme-popover .ko-theme-dot => display:block;width:23px;height:23px;border:2px solid var(--wm-text400);border-radius:50%
 - [style 1] .border-l-violet-500 => --tw-border-opacity: 1;border-left-color:rgb(139 92 246 / var(--tw-border-opacity, 1))
 - [style 1] .border-l-violet-700 => --tw-border-opacity: 1;border-left-color:rgb(109 40 217 / var(--tw-border-opacity, 1))
 - [style 1] .border-l-amber-600 => --tw-border-opacity: 1;border-left-color:rgb(217 119 6 / var(--tw-border-opacity, 1))
 - [style 1] .border-l-blue-700 => --tw-border-opacity: 1;border-left-color:rgb(29 78 216 / var(--tw-border-opacity, 1))
 - [style 1] .border-l-green-700 => --tw-border-opacity: 1;border-left-color:rgb(21 128 61 / var(--tw-border-opacity, 1))
 - [style 1] .border-l-green-800 => --tw-border-opacity: 1;border-left-color:rgb(22 101 52 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-orange-700 => --tw-border-opacity: 1;border-left-color:rgb(194 65 12 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-red-600 => --tw-border-opacity: 1;border-left-color:rgb(220 38 38 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-red-700 => --tw-border-opacity: 1;border-left-color:rgb(185 28 28 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-rose-600 => --tw-border-opacity: 1;border-left-color:rgb(225 29 72 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-rose-700 => --tw-border-opacity: 1;border-left-color:rgb(190 18 60 / var(--tw-border-opacity, 1))
+- [style 1] .placeholder-stone-500::-moz-placeholder => --tw-placeholder-opacity: 1;color:rgb(120 113 108 / var(--tw-placeholder-opacity, 1))
+- [style 1] .placeholder-stone-500::placeholder => --tw-placeholder-opacity: 1;color:rgb(120 113 108 / var(--tw-placeholder-opacity, 1))
+- [style 1] .line-clamp-2 => overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2
+- [style 1] .border-l-amber-700 => --tw-border-opacity: 1;border-left-color:rgb(180 83 9 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-stone-600 => --tw-border-opacity: 1;border-left-color:rgb(87 83 78 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-stone-700 => --tw-border-opacity: 1;border-left-color:rgb(68 64 60 / var(--tw-border-opacity, 1))
+- [style 1] .border-l-yellow-700 => --tw-border-opacity: 1;border-left-color:rgb(161 98 7 / var(--tw-border-opacity, 1))
+- [style 1] .border-pink-400 => --tw-border-opacity: 1;border-color:rgb(244 114 182 / var(--tw-border-opacity, 1))
+- [style 1] .border-stone-200 => --tw-border-opacity: 1;border-color:rgb(231 229 228 / var(--tw-border-opacity, 1))
+- [style 1] .border-stone-500 => --tw-border-opacity: 1;border-color:rgb(120 113 108 / var(--tw-border-opacity, 1))
+- [style 1] .ring-stone-500 => --tw-ring-opacity: 1;--tw-ring-color: rgb(120 113 108 / var(--tw-ring-opacity, 1))
+- [style 1] .hover\:border-stone-400:hover => --tw-border-opacity: 1;border-color:rgb(168 162 158 / var(--tw-border-opacity, 1))
+- [style 1] .hover\:border-stone-500:hover => --tw-border-opacity: 1;border-color:rgb(120 113 108 / var(--tw-border-opacity, 1))
+- [style 1] .focus\:border-stone-500:focus => --tw-border-opacity: 1;border-color:rgb(120 113 108 / var(--tw-border-opacity, 1))
+- [style 1] .border-amber-400 => --tw-border-opacity: 1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))
+- [style 1] .border-amber-500 => --tw-border-opacity: 1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))
+- [style 1] .border-emerald-500 => --tw-border-opacity: 1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))
+- [style 1] .border-indigo-500 => --tw-border-opacity: 1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))
+- [style 1] .border-pink-600 => --tw-border-opacity: 1;border-color:rgb(219 39 119 / var(--tw-border-opacity, 1))
+- [style 1] .border-teal-700 => --tw-border-opacity: 1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))
+- [style 1] .border-violet-600 => --tw-border-opacity: 1;border-color:rgb(124 58 237 / var(--tw-border-opacity, 1))
+- [style 1] .border-violet-700 => --tw-border-opacity: 1;border-color:rgb(109 40 217 / var(--tw-border-opacity, 1))
+- [style 1] .ring-green-400 => --tw-ring-opacity: 1;--tw-ring-color: rgb(74 222 128 / var(--tw-ring-opacity, 1))
+- [style 1] .hover\:border-amber-500:hover => --tw-border-opacity: 1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))
+- [style 1] .focus\:border-amber-500:focus => --tw-border-opacity: 1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))
+- [style 1] .focus-visible\:border-amber-500:focus-visible => --tw-border-opacity: 1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))
+- [style 1] .focus-visible\:ring-game-primary:focus-visible => --tw-ring-opacity: 1;--tw-ring-color: rgb(124 58 237 / var(--tw-ring-opacity, 1))
+- [style 1] .border-amber-600 => --tw-border-opacity: 1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))
+- [style 1] .border-amber-800 => --tw-border-opacity: 1;border-color:rgb(146 64 14 / var(--tw-border-opacity, 1))
+- [style 1] .border-blue-700 => --tw-border-opacity: 1;border-color:rgb(29 78 216 / var(--tw-border-opacity, 1))
+- [style 1] .border-emerald-600 => --tw-border-opacity: 1;border-color:rgb(5 150 105 / var(--tw-border-opacity, 1))
+- [style 1] .border-game-border => --tw-border-opacity: 1;border-color:rgb(74 67 101 / var(--tw-border-opacity, 1))
+- [style 1] .border-green-600 => --tw-border-opacity: 1;border-color:rgb(22 163 74 / var(--tw-border-opacity, 1))
+- [style 1] .border-green-700 => --tw-border-opacity: 1;border-color:rgb(21 128 61 / var(--tw-border-opacity, 1))
+- [style 1] .border-green-800 => --tw-border-opacity: 1;border-color:rgb(22 101 52 / var(--tw-border-opacity, 1))
+- [style 1] .border-indigo-700 => --tw-border-opacity: 1;border-color:rgb(67 56 202 / var(--tw-border-opacity, 1))
+- [style 1] .border-orange-700 => --tw-border-opacity: 1;border-color:rgb(194 65 12 / var(--tw-border-opacity, 1))
+- [style 1] .border-pink-700 => --tw-border-opacity: 1;border-color:rgb(190 24 93 / var(--tw-border-opacity, 1))
+- [style 1] .border-red-600 => --tw-border-opacity: 1;border-color:rgb(220 38 38 / var(--tw-border-opacity, 1))
+- [style 1] .border-red-700 => --tw-border-opacity: 1;border-color:rgb(185 28 28 / var(--tw-border-opacity, 1))
+- [style 1] .border-red-800 => --tw-border-opacity: 1;border-color:rgb(153 27 27 / var(--tw-border-opacity, 1))
+- [style 1] .border-red-900 => --tw-border-opacity: 1;border-color:rgb(127 29 29 / var(--tw-border-opacity, 1))
+- [style 1] .border-rose-600 => --tw-border-opacity: 1;border-color:rgb(225 29 72 / var(--tw-border-opacity, 1))
+- [style 1] .border-rose-700 => --tw-border-opacity: 1;border-color:rgb(190 18 60 / var(--tw-border-opacity, 1))
+- [style 1] .border-rose-800 => --tw-border-opacity: 1;border-color:rgb(159 18 57 / var(--tw-border-opacity, 1))
+- [style 1] .border-rose-900 => --tw-border-opacity: 1;border-color:rgb(136 19 55 / var(--tw-border-opacity, 1))
+- [style 1] .border-yellow-500 => --tw-border-opacity: 1;border-color:rgb(234 179 8 / var(--tw-border-opacity, 1))
 
 ## JavaScript
-- script blocks: 1
-- named functions: 2,752
-- addEventListener types: {'test': 1, 'wayward-image-notice297': 1, 'scroll': 2, 'resize': 2, 'pointerdown': 3, 'keydown': 10, 'change': 13, 'pointermove': 2, 'pointerup': 2, 'dragstart': 1, 'wayward-image-connection297': 1, 'error': 1, 'unhandledrejection': 1, 'click': 16, 'focus': 1, 'input': 3, 'DOMContentLoaded': 1}
-- DOM selector calls: 17
+- script blocks: 5
+- named functions: 7,737
+- addEventListener types: {'test': 1, 'scroll': 1, 'resize': 1, 'pointerdown': 2, 'pointermove': 3, 'blur': 1, 'keydown': 8, 'error': 2, 'unhandledrejection': 1, 'change': 1, 'pointerup': 2, 'pointercancel': 2, 'dragstart': 1, 'click': 1}
+- DOM selector calls: 4
 
 ### storage keys
-- wayward-mod-settings-v1
+- tavern-game
 
 ### network targets
 
 ### notable function names
-- line 219: koValidSaveState175()
-- line 228: koHasAutosave175()
-- line 235: koHasAutosave175()
-- line 244: koRichTarget249()
-- line 251: koNormalizeModSettings239()
-- line 252: koSetBadEnding239()
-- line 259: koCompleteTurn175()
-- line 268: x0()
-- line 275: x0()
-- line 276: xse()
-- line 283: xse()
-- line 284: S0()
-- line 315: sf()
-- line 316: $le()
-- line 4497: koProfile137()
-- line 4511: koVoiceCompile137()
-- line 4519: koVoiceApply137()
-- line 4528: koSay137()
-- line 4532: koVoiceText137()
-- line 4542: koVoiceResult137()
-- line 4551: koCollector170()
-- line 4554: koCollectorRecord170()
-- line 4566: koHash170()
-- line 4571: koMatchText170()
-- line 4578: koIdleKey170()
-- line 4594: koIdleInfo170()
-- line 4643: koIdleId170()
-- line 4644: koIdleNormalize170()
-- line 4682: koToneText170()
-- line 4692: koValidSaveState175()
-- line 4745: koPrepareImportedState175()
-- line 4762: koDefaultModData293()
-- line 4763: koValidModData293()
-- line 4765: koRecoverModData293()
-- line 4775: koNotifyMod293()
-- line 4776: koReadBundle293()
-- line 4787: koAdoptLegacyAuto293()
-- line 4797: koImportedSettings293()
-- line 4801: koSaveObject294()
-- line 4806: koStorageWarning294()
-- line 4811: koAutoStorage294()
-- line 4816: koMergeSave294()
-- line 4833: koHydrated294()
-- line 4837: koLegacyDaysVisible294()
-- line 4838: koBundleState294()
-- line 4839: koSaveInfo294()
-- line 4847: koSettingsConflict294()
-- line 4855: koSettingsNotice294()
-- line 4859: koHasAutosave175()
-- line 4871: koRichTarget249()
-- line 4872: koRichEligible249()
-- line 4884: koRichEnding249()
-- line 4889: koSetRichEnding249()
-- line 4893: koRichEndingSettings249()
-- line 4915: koNormalizeVisitorTraffic272()
-- line 4922: koVisitorTraffic272()
-- line 4923: koQueueVisitorTraffic272()
-- line 4932: koCancelVisitorTraffic273()
-- line 4937: koActivateVisitorTraffic272()
-- line 4942: koNormalizeModSettings239()
-- line 4955: koGetModSettings239()
-- line 4961: koSaveModSettings239()
-- line 4969: koSetBadEnding239()
-- line 4973: koModBadEndingEnabled239()
-- line 4974: koResetLiveLocks239()
-- line 4976: koNotorietyWarningHistoryReset236()
-- line 4983: koNotorietyEnding235()
-- line 5007: koCompleteTurn175()
-- line 5020: koNamedIdentity175()
-- line 5023: koNamedTemplate175()
-- line 5031: koNamedLine175()
-- line 5037: koNamedThought175()
-- line 5044: Kse()
-- line 5048: koLogReference179()
-- line 5049: koLogInit179()
-- line 5073: koLogResolve179()
-- line 5082: resolve()
-- line 5120: koLogTone179()
-- line 5129: o()
-- line 5129: n()
-- line 5129: sD()
-- line 5137: rD()
-- line 5137: _()
-- line 5137: v()
-- line 5137: S()
-- line 5137: $()
-- line 5137: N()
-- line 5137: E()
-- line 5137: q()
-- line 5137: F()
-- line 5137: W()
-- line 5137: P()
-- line 5137: ae()
-- line 5137: V()
-- line 5137: te()
-- line 5137: vb()
-- line 5145: aD()
-- line 5145: a()
-- line 5145: iD()
-- line 5146: koTail170()
-- line 5157: koText()
-- line 5201: lD()
-- line 5201: t()
-- line 5201: o()
-- line 5201: n()
-- line 5201: s()
-- line 5201: j()
-- line 5201: I()
-- line 5201: M()
-- line 5201: F()
-- line 5201: L()
-- line 5201: V()
-- line 5201: Z()
-- line 5201: hD()
-- line 5209: cD()
-- line 5209: o()
-- line 5209: r()
-- line 5209: a()
-- line 5209: _()
-- line 5209: y()
-- line 5209: w()
-- line 5209: k()
-- line 5209: $()
-- line 5209: j()
-- line 5209: fe()
-- line 5209: Q()
-- line 5210: de()
-- line 5213: Se()
-- line 5213: le()
-- line 5213: Ce()
-- line 5213: be()
-- line 5213: Re()
-- line 5213: et()
-- line 5213: ot()
-- line 5213: $e()
-- line 5213: me()
-- line 5213: Ae()
-- line 5213: Be()
-- line 5213: yt()
-- line 5213: he()
-- line 5213: De()
-- line 5213: tt()
-- line 5213: wt()
-- line 5213: Tt()
-- line 5213: ye()
-- line 5213: J()
-- line 5213: _e()
-- line 5213: re()
-- line 5213: ge()
-- line 5213: oo()
-- line 5213: Zc()
-- line 5213: ed()
-- line 5213: Yl()
-- line 5213: Ls()
-- line 5213: Gl()
-- line 5213: ma()
-- line 5213: Ul()
-- line 5213: F0()
-- line 5213: G0()
-- line 5213: q0()
-- line 5213: U0()
-- line 5213: zl()
-- line 5213: lR()
-- line 5213: cR()
-- line 5213: dR()
-- line 5213: fa()
-- line 5213: z0()
-- line 5213: V0()
-- line 5213: uR()
-- line 5213: K0()
-- line 5213: J0()
-- line 5213: gR()
-- line 5213: wR()
-- line 5213: Jl()
-- line 5213: id()
-- line 5213: kR()
-- line 5213: vR()
-- line 5213: Sp()
-- line 5213: tk()
-- line 5213: Tp()
-- line 5213: Ql()
-- line 5213: xR()
-- line 5213: $p()
-- line 5213: ok()
-- line 5213: ik()
-- line 5213: eh()
-- line 5213: TR()
-- line 5213: lk()
-- line 5213: hd()
-- line 5213: hk()
-- line 5213: $R()
-- line 5213: th()
-- line 5213: oh()
-- line 5213: d()
-- line 5213: IR()
-- line 5213: jR()
-- line 5213: Np()
-- line 5213: Cp()
-- line 5213: ck()
-- line 5213: dk()
-- line 5213: md()
-- line 5213: fd()
-- line 5213: uk()
-- line 5213: mn()
-- line 5213: d()
-- line 5213: WR()
-- line 5213: Pp()
-- line 5213: bk()
-- line 5213: wk()
-- line 5213: ZR()
-- line 5213: eA()
-- line 5213: kk()
-- line 5213: vk()
-- line 5213: oA()
-- line 5213: _d()
-- line 5213: nA()
-- line 5213: Tk()
-- line 5213: $k()
-- line 5213: sA()
-- line 5213: rA()
-- line 5213: aA()
-- line 5213: iA()
-- line 5213: lA()
-- line 5213: lh()
-- line 5213: Ik()
-- line 5213: jk()
-- line 5213: Nk()
-- line 5213: Ck()
-- line 5213: Bp()
-- line 5213: hA()
-- line 5213: Rk()
-- line 5213: gd()
-- line 5213: yd()
-- line 5213: gr()
-- line 5213: Lk()
-- line 5213: Bk()
-- line 5213: Ut()
-- line 5213: Up()
-- line 5213: dh()
-- line 5213: Wk()
-- line 5213: zp()
-- line 5213: uh()
-- line 5213: wd()
-- line 5213: pi()
-- line 5213: Yk()
-- line 5213: Fk()
-- line 5214: kd()
-- line 5214: vd()
-- line 5214: Jp()
-- line 5214: yA()
-- line 5214: Xp()
-- line 5214: yr()
-- line 5214: qk()
-- line 5214: pa()
-- line 5214: fh()
-- line 5214: gi()
-- line 5214: xd()
-- line 5214: br()
-- line 5214: zt()
-- line 5214: Ft()
-- line 5214: bi()
-- line 5214: en()
-- line 5214: Sd()
-- line 5214: Uk()
-- line 5214: zk()
-- line 5214: Td()
-- line 5214: Vk()
-- line 5214: Kk()
-- line 5214: kA()
-- line 5214: kr()
-- line 5214: ya()
-- line 5214: Jk()
-- line 5214: o_()
-- line 5214: n_()
-- line 5214: Qk()
-- line 5214: Xk()
-- line 5214: s_()
-- line 5214: r_()
-- line 5214: Zk()
-- line 5214: Nd()
-- line 5214: ev()
-- line 5214: vi()
-- line 5214: a_()
-- line 5214: ph()
-- line 5214: Cd()
-- line 5214: tv()
-- line 5214: ov()
-- line 5214: d()
-- line 5214: p()
-- line 5214: b()
-- line 5214: x()
-- line 5214: T()
-- line 5214: R()
-- line 5214: Y()
-- line 5214: U()
-- line 5214: ce()
-- line 5214: ve()
-- line 5214: Te()
-- line 5214: ke()
-- line 5214: He()
-- line 5214: Fe()
-- line 5214: Ue()
-- line 5214: ao()
-- line 5214: l_()
-- line 5214: h_()
-- line 5214: c_()
-- line 5214: Ti()
-- line 5214: Cn()
-- line 5214: d_()
-- line 5214: sv()
-- line 5214: qs()
-- line 5214: u_()
-- line 5214: rv()
-- line 5214: Us()
-- line 5214: xr()
-- line 5214: Dd()
-- line 5214: av()
-- line 5214: Ed()
-- line 5214: iv()
-- line 5214: wa()
-- line 5214: m_()
-- line 5214: $i()
-- line 5214: lv()
-- line 5214: f_()
-- line 5214: Md()
-- line 5214: __()
-- line 5214: Oo()
-- line 5214: y_()
-- line 5214: b_()
-- line 5214: w_()
-- line 5214: cs()
-- line 5214: Rn()
-- line 5214: kh()
-- line 5214: k_()
-- line 5214: v_()
-- line 5214: hv()
-- line 5214: cv()
-- line 5214: dv()
-- line 5214: uv()
-- line 5214: mv()
-- line 5214: fv()
-- line 5214: pv()
-- line 5214: _v()
-- line 5214: vh()
-- line 5214: gv()
-- line 5214: Hd()
-- line 5214: Ld()
-- line 5214: yv()
-- line 5214: x_()
-- line 5214: bv()
-- line 5214: wv()
-- line 5214: kv()
-- line 5214: vv()
-- line 5214: S_()
-- line 5214: xv()
-- line 5214: Sv()
-- line 5214: Tv()
-- line 5214: SA()
-- line 5214: $v()
-- line 5214: TA()
-- line 5214: $A()
-- line 5214: Iv()
-- line 5214: jv()
-- line 5214: Nv()
-- line 5214: Gn()
-- line 5214: T_()
-- line 5214: Cv()
-- line 5214: Rv()
-- line 5214: Av()
-- line 5214: $_()
-- line 5214: Ii()
-- line 5216: I_()
-- line 5216: j_()
-- line 5216: Dv()
-- line 5216: Ev()
-- line 5216: Mv()
-- line 5216: Pv()
-- line 5216: Ov()
-- line 5216: qo()
-- line 5216: Hv()
-- line 5216: Lv()
-- line 5216: Bv()
-- line 5216: Wv()
-- line 5216: Yv()
-- line 5216: N_()
-- line 5216: Fv()
-- line 5216: C_()
-- line 5216: Gv()
-- line 5216: qv()
-- line 5216: A_()
-- line 5216: Uv()
-- line 5216: D_()
-- line 5216: Yd()
-- line 5216: AA()
-- line 5216: zv()
-- line 5216: E_()
-- line 5216: Vv()
-- line 5216: Fd()
-- line 5216: zs()
-- line 5216: DA()
-- line 5216: xh()
-- line 5216: Ho()
-- line 5216: EA()
-- line 5216: MA()
-- line 5216: ji()
-- line 5216: P_()
-- line 5216: OA()
-- line 5216: Sh()
-- line 5216: qd()
-- line 5216: O_()
-- line 5216: Zv()
-- line 5216: ex()
-- line 5216: tx()
-- line 5216: H_()
-- line 5216: L_()
-- line 5216: Sr()
-- line 5216: ox()
-- line 5216: nx()
-- line 5216: Un()
-- line 5216: sx()
-- line 5216: ds()
-- line 5216: HA()
-- line 5216: rx()
-- line 5216: ax()
-- line 5216: ix()
-- line 5216: lx()
-- line 5216: Uo()
-- line 5216: Ir()
-- line 5216: zn()
-- line 5216: nn()
-- line 5216: hx()
-- line 5216: q_()
-- line 5216: U_()
-- line 5216: BA()
-- line 5216: jr()
-- line 5216: cx()
-- line 5216: z_()
-- line 5216: xa()
-- line 5216: V_()
-- line 5216: Sa()
-- line 5216: dx()
-- line 5216: ux()
-- line 5216: K_()
-- line 5216: Zd()
-- line 5216: WA()
-- line 5216: YA()
-- line 5216: mx()
-- line 5216: fx()
-- line 5216: Ta()
-- line 5216: FA()
-- line 5216: Ri()
-- line 5216: px()
-- line 5216: no()
-- line 5216: GA()
-- line 5216: _x()
-- line 5216: qA()
-- line 5216: UA()
-- line 5216: yx()
-- line 5216: zA()
-- line 5216: Dn()
-- line 5216: J_()
-- line 5216: VA()
-- line 5216: Nr()
-- line 5216: eu()
-- line 5216: $a()
-- line 5216: tu()
-- line 5216: Q_()
-- line 5216: X_()
-- line 5216: KA()
-- line 5216: Z_()
-- line 5216: JA()
-- line 5216: bx()
-- line 5216: wx()
-- line 5216: ou()
-- line 5216: nu()
-- line 5216: kx()
-- line 5216: eg()
-- line 5216: QA()
-- line 5216: tg()
-- line 5216: su()
-- line 5216: og()
-- line 5216: ru()
-- line 5216: xx()
-- line 5216: XA()
-- line 5216: au()
-- line 5216: s2()
-- line 5216: e()
-- line 5216: dD()
-- line 5216: pD()
-- line 5216: gD()
-- line 5216: wD()
-- line 5216: qa()
-- line 5216: vD()
-- line 5216: xD()
-- line 5216: SD()
-- line 5216: TD()
-- line 5216: rm()
-- line 5216: r2()
-- line 5216: a2()
-- line 5216: $D()
+- line 53: n()
+- line 53: o()
+- line 53: TKe()
+- line 61: IKe()
+- line 61: m()
+- line 61: b()
+- line 61: S()
+- line 61: v()
+- line 61: O()
+- line 61: M()
+- line 61: H()
+- line 61: L()
+- line 61: D()
+- line 61: z()
+- line 61: Z()
+- line 61: J()
+- line 61: re()
+- line 61: bq()
+- line 69: NKe()
+- line 69: a()
+- line 69: AKe()
+- line 77: EKe()
+- line 77: t()
+- line 77: n()
+- line 77: o()
+- line 77: s()
+- line 77: T()
+- line 77: x()
+- line 77: I()
+- line 77: L()
+- line 77: G()
+- line 77: J()
+- line 77: U()
+- line 77: $Ke()
+- line 85: jKe()
+- line 85: n()
+- line 85: r()
+- line 85: a()
+- line 85: m()
+- line 85: p()
+- line 85: _()
+- line 85: y()
+- line 85: v()
+- line 85: T()
+- line 85: te()
+- line 85: C()
+- line 86: ae()
+- line 89: ce()
+- line 89: ve()
+- line 89: fe()
+- line 89: Ee()
+- line 89: Ie()
+- line 89: ge()
+- line 89: Ne()
+- line 89: ye()
+- line 89: se()
+- line 89: $e()
+- line 89: It()
+- line 89: gt()
+- line 89: ut()
+- line 89: bt()
+- line 89: Le()
+- line 89: yt()
+- line 89: bn()
+- line 89: kn()
+- line 89: Ae()
+- line 89: He()
+- line 89: Dt()
+- line 89: Pt()
+- line 89: bs()
+- line 89: kt()
+- line 89: gn()
+- line 89: Dn()
+- line 89: Yn()
+- line 89: tn()
+- line 89: Nh()
+- line 89: Ws()
+- line 89: Ti()
+- line 89: Rf()
+- line 89: Tg()
+- line 89: en()
+- line 89: ft()
+- line 89: vs()
+- line 89: t5()
+- line 89: n5()
+- line 89: fl()
+- line 89: gx()
+- line 89: rse()
+- line 89: MUe()
+- line 89: ase()
+- line 89: ise()
+- line 89: LUe()
+- line 89: FUe()
+- line 89: _x()
+- line 89: i5()
+- line 89: BUe()
+- line 89: YUe()
+- line 89: M4()
+- line 89: use()
+- line 89: R4()
+- line 89: yx()
+- line 89: GUe()
+- line 89: C4()
+- line 89: fse()
+- line 89: yse()
+- line 89: kx()
+- line 89: qUe()
+- line 89: wse()
+- line 89: c5()
+- line 89: bse()
+- line 89: KUe()
+- line 89: vx()
+- line 89: Sx()
+- line 89: g()
+- line 89: VUe()
+- line 89: zUe()
+- line 89: L4()
+- line 89: H4()
+- line 89: kse()
+- line 89: vse()
+- line 89: f5()
+- line 89: m5()
+- line 89: Sse()
+- line 89: Ii()
+- line 89: g()
+- line 89: lqe()
+- line 89: U4()
+- line 89: $se()
+- line 89: jse()
+- line 89: bqe()
+- line 89: kqe()
+- line 89: Ose()
+- line 89: Mse()
+- line 89: Sqe()
+- line 89: g5()
+- line 89: xqe()
+- line 89: Dse()
+- line 89: Pse()
+- line 89: Tqe()
+- line 89: Iqe()
+- line 89: Nqe()
+- line 89: Aqe()
+- line 89: Eqe()
+- line 89: Ex()
+- line 89: Lse()
+- line 89: Hse()
+- line 89: Wse()
+- line 89: Fse()
+- line 89: z4()
+- line 89: $qe()
+- line 89: Bse()
+- line 89: _5()
+- line 89: y5()
+- line 89: Wf()
+- line 89: Jse()
+- line 89: Xse()
+- line 89: Mo()
+- line 89: t6()
+- line 89: Ox()
+- line 89: Qse()
+- line 89: n6()
+- line 89: Mx()
+- line 89: b5()
+- line 89: tb()
+- line 89: Zse()
+- line 89: ere()
+- line 90: k5()
+- line 90: v5()
+- line 90: r6()
+- line 90: Hqe()
+- line 90: i6()
+- line 90: Ff()
+- line 90: nre()
+- line 90: Ig()
+- line 90: Cx()
+- line 90: ob()
+- line 90: S5()
+- line 90: Bf()
+- line 90: Ro()
+- line 90: No()
+- line 90: rb()
+- line 90: Ga()
+- line 90: x5()
+- line 90: ore()
+- line 90: sre()
+- line 90: T5()
+- line 90: rre()
+- line 90: are()
+- line 90: Bqe()
+- line 90: Gf()
+- line 90: Eg()
+- line 90: ire()
+- line 90: d6()
+- line 90: u6()
+- line 90: lre()
+- line 90: cre()
+- line 90: f6()
+- line 90: m6()
+- line 90: hre()
+- line 90: E5()
+- line 90: dre()
+- line 90: lb()
+- line 90: p6()
+- line 90: Dx()
+- line 90: $5()
+- line 90: ure()
+- line 90: fre()
+- line 90: g()
+- line 90: k()
+- line 90: N()
+- line 90: A()
+- line 90: R()
+- line 90: B()
+- line 90: oe()
+- line 90: ie()
+- line 90: ke()
+- line 90: Ce()
+- line 90: Fe()
+- line 90: Re()
+- line 90: ct()
+- line 90: _t()
+- line 90: vt()
+- line 90: Ts()
+- line 90: _6()
+- line 90: y6()
+- line 90: w6()
+- line 90: db()
+- line 90: gl()
+- line 90: b6()
+- line 90: pre()
+- line 90: Qd()
+- line 90: k6()
+- line 90: gre()
+- line 90: Zd()
+- line 90: qf()
+- line 90: M5()
+- line 90: _re()
+- line 90: R5()
+- line 90: yre()
+- line 90: jg()
+- line 90: v6()
+- line 90: ub()
+- line 90: wre()
+- line 90: S6()
+- line 90: C5()
+- line 90: T6()
+- line 90: Xr()
+- line 90: N6()
+- line 90: A6()
+- line 90: E6()
+- line 90: Oh()
+- line 90: _l()
+- line 90: Bx()
+- line 90: $6()
+- line 90: j6()
+- line 90: bre()
+- line 90: kre()
+- line 90: vre()
+- line 90: Sre()
+- line 90: xre()
+- line 90: Tre()
+- line 90: Ire()
+- line 90: Nre()
+- line 90: Yx()
+- line 90: Are()
+- line 90: L5()
+- line 90: H5()
+- line 90: Ere()
+- line 90: O6()
+- line 90: $re()
+- line 90: jre()
+- line 90: Ore()
+- line 90: Mre()
+- line 90: M6()
+- line 90: Rre()
+- line 90: Cre()
+- line 90: Dre()
+- line 90: Uqe()
+- line 90: Pre()
+- line 90: qqe()
+- line 90: Kqe()
+- line 90: Lre()
+- line 90: Hre()
+- line 90: Wre()
+- line 90: yc()
+- line 90: R6()
+- line 90: Fre()
+- line 90: Bre()
+- line 90: Yre()
+- line 90: C6()
+- line 90: fb()
+- line 92: D6()
+- line 92: P6()
+- line 92: Gre()
+- line 92: Ure()
+- line 92: qre()
+- line 92: Kre()
+- line 92: Vre()
+- line 92: ga()
+- line 92: zre()
+- line 92: Jre()
+- line 92: Xre()
+- line 92: Qre()
+- line 92: Zre()
+- line 92: L6()
+- line 92: eae()
+- line 92: H6()
+- line 92: tae()
+- line 92: nae()
+- line 92: F6()
+- line 92: oae()
+- line 92: B6()
+- line 92: B5()
+- line 92: Zqe()
+- line 92: sae()
+- line 92: Y6()
+- line 92: rae()
+- line 92: Y5()
+- line 92: eu()
+- line 92: eKe()
+- line 92: Gx()
+- line 92: Qr()
+- line 92: tKe()
+- line 92: nKe()
+- line 92: mb()
+- line 92: U6()
+- line 92: sKe()
+- line 92: Ux()
+- line 92: U5()
+- line 92: q6()
+- line 92: hae()
+- line 92: dae()
+- line 92: uae()
+- line 92: K6()
+- line 92: V6()
+- line 92: Kf()
+- line 92: fae()
+- line 92: mae()
+- line 92: bc()
+- line 92: pae()
+- line 92: Mh()
+- line 92: rKe()
+- line 92: gae()
+- line 92: _ae()
+- line 92: yae()
+- line 92: wae()
+- line 92: _a()
+- line 92: Jf()
+- line 92: kc()
+- line 92: Ka()
+- line 92: bae()
+- line 92: eW()
+- line 92: tW()
+- line 92: iKe()
+- line 92: Xf()
+- line 92: kae()
+- line 92: nW()
+- line 92: Rg()
+- line 92: oW()
+- line 92: Cg()
+- line 92: vae()
+- line 92: Sae()
+- line 92: sW()
+- line 92: Z5()
+- line 92: lKe()
+- line 92: cKe()
+- line 92: xae()
+- line 92: Tae()
+- line 92: Dg()
+- line 92: hKe()
+- line 92: _b()
+- line 92: Iae()
+- line 92: hs()
+- line 92: dKe()
+- line 92: Nae()
+- line 92: uKe()
+- line 92: fKe()
+- line 92: Eae()
+- line 92: mKe()
+- line 92: wl()
+- line 92: rW()
+- line 92: pKe()
+- line 92: Qf()
+- line 92: e$()
+- line 92: Pg()
+- line 92: t$()
+- line 92: aW()
+- line 92: iW()
+- line 92: gKe()
+- line 92: lW()
+- line 92: _Ke()
+- line 92: $ae()
+- line 92: jae()
+- line 92: n$()
+- line 92: o$()
+- line 92: Oae()
+- line 92: cW()
+- line 92: yKe()
+- line 92: hW()
+- line 92: s$()
+- line 92: dW()
+- line 92: r$()
+- line 92: Rae()
+- line 92: wKe()
+- line 92: a$()
+- line 92: Pke()
+- line 92: e()
+- line 92: OKe()
+- line 92: DKe()
+- line 92: Cp()
+- line 92: Zn()
+- line 92: Wr()
+- line 92: Dp()
+- line 92: Fke()
+- line 92: Ol()
+- line 92: hi()
+- line 92: HKe()
+- line 92: Bc()
+- line 92: rt()
+- line 92: xD()
+- line 92: je()
+- line 92: Ov()
+- line 92: YKe()
+- line 92: Mu()
+- line 92: UKe()
+- line 92: qKe()
+- line 92: KKe()
+- line 92: VKe()
+- line 92: zKe()
+- line 92: JKe()
+- line 92: Tq()
+- line 92: Gke()
+- line 92: XKe()
+- line 92: QKe()
+- line 92: qke()
+- line 92: eVe()
+- line 92: Kke()
+- line 92: c$()
+- line 92: nVe()
+- line 92: Iq()
+- line 92: rVe()
+- line 92: NA()
+- line 92: Pp()
+- line 92: aVe()
+- line 92: AD()
+- line 92: iVe()
+- line 92: lVe()
+- line 92: Vke()
+- line 92: fVe()
+- line 92: mVe()
+- line 92: pVe()
+- line 92: _Ve()
+- line 92: wVe()
+- line 92: bVe()
+- line 92: kVe()
+- line 92: vVe()
+- line 92: SVe()
+- line 92: xVe()
+- line 92: zke()
+- line 92: TVe()
+- line 92: Vae()
+- line 92: IVe()
+- line 92: zae()
+- line 92: yW()
+- line 92: Eq()
+- line 92: $q()
+- line 92: wW()
+- line 92: G_()
+- line 92: rf()
+- line 92: AA()
+- line 94: ED()
+- line 94: qt()
+- line 94: Vy()
+- line 94: jq()
+- line 94: Vt()
+- line 94: af()
+- line 94: Oa()
+- line 94: Mv()
+- line 94: K()
+- line 94: Ma()
+- line 94: Fr()
+- line 94: Oq()
+- line 94: EA()
+- line 94: wr()
+- line 94: Oe()
+- line 94: Ra()
+- line 94: dI()
+- line 94: Zh()
+- line 94: e0e()
+- line 94: co()
+- line 94: wze()
+- line 94: bze()
+- line 94: Fo()
+- line 94: t0e()
+- line 94: kze()
+- line 94: Ns()
+- line 94: Rv()
+- line 94: ze()
+- line 94: vze()
+- line 94: Sze()
 
 ### function-name families
-- o: 10
+- M: 11
+- L: 11
 - n: 10
-- J: 10
-- x: 9
-- v: 9
-- N: 9
-- F: 9
-- G: 9
-- R: 9
+- m: 10
+- v: 10
+- y: 10
+- S: 9
+- H: 9
+- T: 9
+- U: 9
+- C: 9
+- g: 9
+- $: 9
 - B: 9
-- E: 8
-- q: 8
-- P: 8
+- o: 8
 - t: 8
+- _: 8
+- E: 8
 - w: 8
-- U: 8
-- K: 8
-- T: 8
-- W: 7
-- a: 7
-- s: 7
-- j: 7
-- M: 7
-- L: 7
-- r: 7
-- Q: 7
-- d: 7
+- Y: 8
 - b: 7
-- Y: 7
-- h: 7
-- c: 7
-- m: 7
-- X: 7
-- S: 6
-- _: 6
-- $: 6
-- V: 6
-- k: 6
-- e: 6
-- H: 6
-- i: 6
-- f: 6
-- C: 6
-- A: 6
-- Z: 5
-- z: 5
-- p: 5
-- O: 5
-- l: 5
-- D: 5
-- y: 4
-- g: 4
-- u: 4
-- koHasAutosave: 3
-- xse: 3
-- I: 3
-- koValidSaveState: 2
-- koRichTarget: 2
-- koNormalizeModSettings: 2
-- koSetBadEnding: 2
-- koCompleteTurn: 2
-- sf: 2
-- $le: 2
-- koProfile: 2
-- Kse: 2
-- koVoiceCompile: 1
-- koVoiceApply: 1
-- koSay: 1
-- koVoiceText: 1
-- koVoiceResult: 1
-- koCollector: 1
-- koCollectorRecord: 1
-- koHash: 1
-- koMatchText: 1
-- koIdleKey: 1
-- koIdleInfo: 1
-- koIdleId: 1
-- koIdleNormalize: 1
-- koToneText: 1
-- koPrepareImportedState: 1
-- koDefaultModData: 1
-- koValidModData: 1
-- koRecoverModData: 1
-- koNotifyMod: 1
-- koReadBundle: 1
-- koAdoptLegacyAuto: 1
-- koImportedSettings: 1
-- koSaveObject: 1
-- koStorageWarning: 1
-- koAutoStorage: 1
-- koMergeSave: 1
-- koHydrated: 1
-- koLegacyDaysVisible: 1
-- koBundleState: 1
-- koSaveInfo: 1
-- koSettingsConflict: 1
-- koSettingsNotice: 1
-- koRichEligible: 1
-- koRichEnding: 1
-- koSetRichEnding: 1
-- koRichEndingSettings: 1
-- koNormalizeVisitorTraffic: 1
-- koVisitorTraffic: 1
-- koQueueVisitorTraffic: 1
-- koCancelVisitorTraffic: 1
-- koActivateVisitorTraffic: 1
-- koGetModSettings: 1
-- koSaveModSettings: 1
-- koModBadEndingEnabled: 1
-- koResetLiveLocks: 1
-- koNotorietyWarningHistoryReset: 1
-- koNotorietyEnding: 1
-- koNamedIdentity: 1
-- koNamedTemplate: 1
-- koNamedLine: 1
-- koNamedThought: 1
-- koLogReference: 1
-- koLogInit: 1
-- koLogResolve: 1
-- resolve: 1
+- O: 7
+- D: 7
+- Z: 7
+- J: 7
+- x: 7
+- G: 7
+- p: 7
+- R: 7
+- k: 7
+- d: 7
+- u: 7
+- N: 7
+- V: 7
+- e: 7
+- a: 6
+- r: 6
+- c: 6
+- j: 6
+- P: 6
+- I: 5
+- i: 5
+- f: 5
+- A: 5
+- F: 5
+- K: 5
+- h: 5
+- W: 5
+- X: 5
+- z: 4
+- s: 4
+- q: 4
+- l: 4
+- Q: 3
+- TKe: 1
+- IKe: 1
+- re: 1
+- bq: 1
+- NKe: 1
+- AKe: 1
+- EKe: 1
+- $Ke: 1
+- jKe: 1
+- te: 1
+- ae: 1
+- ce: 1
+- ve: 1
+- fe: 1
+- Ee: 1
+- Ie: 1
+- ge: 1
+- Ne: 1
+- ye: 1
+- se: 1
+- $e: 1
+- It: 1
+- gt: 1
+- ut: 1
+- bt: 1
+- Le: 1
+- yt: 1
+- bn: 1
+- kn: 1
+- Ae: 1
+- He: 1
+- Dt: 1
+- Pt: 1
+- bs: 1
+- kt: 1
+- gn: 1
+- Dn: 1
+- Yn: 1
+- tn: 1
+- Nh: 1
+- Ws: 1
+- Ti: 1
+- Rf: 1
+- Tg: 1
+- en: 1
+- ft: 1
+- vs: 1
+- fl: 1
+- gx: 1
+- rse: 1
+- MUe: 1
+- ase: 1
+- ise: 1
+- LUe: 1
+- FUe: 1
+- _x: 1
+- BUe: 1
+- YUe: 1
+- use: 1
+- yx: 1
+- GUe: 1
+- fse: 1
+- yse: 1
+- kx: 1
+- qUe: 1
+- wse: 1

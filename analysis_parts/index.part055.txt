@@ -1,0 +1,732 @@
+-stone-500 pt-px",children:"시간"}),u.jsxs("span",{className:"text-stone-300",children:["about ",n(t.msPerClick),"밀리초, 최대 ",n(t.worstMs),"밀리초 · 최근 ",t.clicks," click",t.clicks===1?"":"s",t.worstMs>w0e&&u.jsx("span",{className:"text-amber-400",children:" · 느림"})]})]})}function yq(e){const t=[];e.error&&t.push(((...__koSlots)=>`불러오기 실패 · ${__koSlots[0]}`)((e.error))),e.hookError&&t.push(`${e.hookError.stopped?((...__koSlots)=>`오류가 ${__koSlots[0]}회 발생하여 연동을 중지했습니다`)((e.hookError.count)):((...__koSlots)=>`연동 오류 ${__koSlots[0]}회`)((e.hookError.count),(e.hookError.count===1?"":"s"))}: ${e.hookError.message}`);for(const n of e.sources)n.failure&&t.push(`${n.failure.stopped?((...__koSlots)=>`선택지 제공 기능 ${__koSlots[0]}에서 오류가 ${__koSlots[1]}회 발생하여 중지했습니다`)((n.id),(n.failure.count)):((...__koSlots)=>`선택지 제공 기능 ${__koSlots[0]}의 오류 ${__koSlots[1]}회`)((n.id),(n.failure.count),(n.failure.count===1?"":"s"))}: ${n.failure.message}`);return t}function qo({label:e,items:t}){return t.length?u.jsxs("div",{className:"flex gap-2",children:[u.jsx("span",{className:"w-16 shrink-0 font-mono text-[0.6rem] uppercase tracking-widest text-stone-500 pt-px",children:e}),u.jsx("span",{className:"text-stone-300",children:t.map(n=>n.name).join(" · ")})]}):null}function YDn({mod:e,open:t,onOpen:n,onToggle:o,onRemove:s}){const r=yq(e),a=r.length?"fault":e.warnings.length?"warn":e.on?"on":"off",i={fault:"bg-red-500 shadow-[0_0_6px] shadow-red-500",warn:"bg-amber-400 shadow-[0_0_6px] shadow-amber-400",on:"bg-emerald-400 shadow-[0_0_6px] shadow-emerald-400",off:"bg-stone-600"}[a],l=pUe(e),c=!e.builtIn&&Qoe(e.id)?"mods 폴더":e.builtIn?void 0:e.author;return u.jsxs("div",{"data-mod":e.id,className:`border-b border-stone-800/70 last:border-b-0 ${t?"bg-stone-900":""}`,children:[u.jsxs("div",{className:"grid grid-cols-[minmax(0,1fr)_auto] items-center hover:bg-stone-900",children:[u.jsxs("button",{type:"button","aria-expanded":t,onClick:n,className:"grid min-h-[2.75rem] desk:min-h-0 grid-cols-[0.5rem_minmax(0,1fr)_auto] items-center gap-x-3 py-1.5 pl-4 pr-3 text-left",children:[u.jsx("span",{className:`h-2 w-2 rounded-full ${i}`,title:a}),u.jsxs("span",{className:"min-w-0 flex items-baseline gap-2",children:[u.jsx("span",{className:`truncate text-sm ${e.on?"text-stone-100":"text-stone-400"}`,children:e.name}),u.jsx("span",{className:"hidden sm:inline truncate font-mono text-[0.6rem] text-stone-500",children:e.id}),c&&u.jsx("span",{className:"hidden sm:inline truncate font-mono text-[0.6rem] text-amber-600",children:c})]}),u.jsxs("span",{className:"hidden md:block truncate max-w-[18rem] text-right font-mono text-[0.65rem] text-stone-400",children:[r.length?u.jsx("span",{className:"text-red-400",children:"fault"}):e.chosen&&e.blockedBy.length?u.jsxs("span",{className:"text-amber-500",children:["필요한 모드 · ",e.blockedBy.join(", ")]}):e.chosen&&e.standIn?u.jsxs("span",{className:"text-amber-500",children:["대체 모드 · ",e.standIn]}):l.join(" · "),e.version&&u.jsxs("span",{className:"ml-2 text-stone-500",children:["v",e.version]})]})]}),e.required?u.jsx("span",{className:"w-[5.25rem] pr-4 text-right font-mono text-[0.6rem] uppercase tracking-widest text-stone-500",children:"항상 켜짐"}):u.jsx("button",{type:"button",role:"switch","aria-checked":e.chosen,"aria-label":e.name,onClick:()=>o(!e.chosen),className:`min-h-[2.75rem] desk:min-h-0 w-[5.25rem] py-1.5 pr-4 text-right font-mono text-[0.6rem] uppercase tracking-widest ${e.on?"text-emerald-400 hover:text-emerald-300":e.chosen?"text-amber-500 hover:text-amber-400":"text-stone-500 hover:text-stone-300"}`,children:e.chosen?"켜짐":"꺼짐"})]}),t&&u.jsxs("div",{className:"ml-[1.35rem] mr-4 mb-2 border-l border-stone-700 pl-3 space-y-1.5 text-xs",children:[e.description&&u.jsx("p",{className:"text-stone-300",children:e.description}),s&&u.jsx("p",{className:"text-stone-400",children:"여기에 추가하면 게임이 파일 사본을 보관합니다. 업데이트하려면 ‘+ .js 추가’로 새 파일을 다시 넣으세요."}),u.jsx("p",{className:"md:hidden font-mono text-[0.65rem] text-stone-400",children:[e.id,...l,e.version&&`v${e.version}`].filter(Boolean).join(" · ")}),r.map(h=>u.jsx("p",{className:"text-red-400",children:h},h)),e.warnings.length>0&&u.jsxs("div",{className:"text-amber-400",children:[u.jsxs("p",{children:["일부 항목을 추가하지 못했습니다(",e.warnings.length,"):"]}),u.jsx("ul",{className:"list-disc pl-4",children:e.warnings.map(h=>u.jsx("li",{children:h},h))})]}),u.jsx(qo,{label:"필요한 모듈",items:e.needs}),u.jsx(qo,{label:"이 모듈에 의존하는 모듈",items:e.neededBy}),e.chosen&&e.blockedBy.length>0&&!r.length&&u.jsxs("p",{className:"text-amber-400",children:["현재 꺼져 있습니다. ",e.blockedBy.join(" and "),"을(를) 켜야 사용할 수 있습니다."]}),e.chosen&&e.standIn&&!r.length&&u.jsxs("p",{className:"text-amber-400",children:["대체 모드 ",e.standIn,"사용 중에는 꺼집니다."]}),e.partOf&&u.jsxs("p",{className:"text-stone-400",children:["소속 모드 · ",e.partOf.name,"이 모드가 켜져 있을 때만 작동합니다."]}),u.jsx(qo,{label:"대체 대상",items:e.replacesModules}),u.jsx(qo,{label:"성행위",items:e.acts}),u.jsx(qo,{label:"수락 조건",items:e.gates}),u.jsx(qo,{label:"판단 근거",items:e.reasons}),u.jsx(qo,{label:"행동",items:e.verbs}),u.jsx(qo,{label:"대담한 제안",items:e.dares}),u.jsx(qo,{label:"대담한 제안 유형",items:e.dareFamilies}),u.jsx(qo,{label:"신체 규칙",items:e.bodyRules}),u.jsx(qo,{label:"선택지",items:e.sources.map(h=>({id:h.id,name:h.id}))}),u.jsx(qo,{label:"계획",items:e.conditions.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"패널",items:e.panels.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"버튼",items:e.buttons.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"의상",items:e.outfits.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"기류",items:e.currents.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"새 게임의 여성 캐릭터",items:e.women.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"그림 속 상태",items:e.pictureStates.map(h=>({id:h,name:h}))}),u.jsx(qo,{label:"그림",items:e.pictures.map(h=>({id:h,name:h}))}),e.lists.map(h=>u.jsx(qo,{label:h.label,items:h.names.map(d=>({id:d,name:d}))},h.label)),u.jsx(qo,{label:"훅",items:e.hooks.map(h=>({id:h,name:h}))}),u.jsx(BDn,{id:e.id}),u.jsx(qo,{label:"대체 항목",items:e.replaces.map(h=>({id:`${h.section}:${h.id}`,name:`${h.of}'s ${(mUe[h.section]??[h.section])[0]} ${h.id}${h.terms?((...__koSlots)=>` (모든 조건 · ${__koSlots[0]})`)((h.terms.join(", ")||"none")):""}`}))}),u.jsx(qo,{label:"보류 항목",items:e.shelves.map(h=>({id:h,name:FDn(h)}))}),u.jsx(qo,{label:"충돌",items:e.conflicts.map(h=>({id:`${h.withId}:${h.what}:${h.kept}`,name:h.kept?((...__koSlots)=>`${__koSlots[0]} · ${__koSlots[1]} 대신 이 모드의 항목을 사용합니다`)((h.what),(h.with)):((...__koSlots)=>`${__koSlots[0]} · 이 모드 대신 ${__koSlots[1]}의 항목을 사용합니다`)((h.what),(h.with))}))}),(e.pages.length>0||s)&&u.jsxs("div",{className:"flex flex-wrap gap-x-4 gap-y-1",children:[e.on&&e.pages.map(h=>u.jsxs("button",{onClick:()=>T0e(e.id,h.id),className:"font-mono text-[0.65rem] uppercase tracking-widest text-amber-300 hover:text-amber-200",children:["열기 · ",h.title]},h.id)),s&&u.jsx("button",{onClick:s,className:"font-mono text-[0.65rem] uppercase tracking-widest text-stone-400 hover:text-red-300",children:"제거"})]})]})]})}function dB({title:e,count:t,children:n}){return t?u.jsxs("section",{children:[u.jsxs("h3",{className:"flex items-center gap-2 px-4 pt-3 pb-1 font-mono text-[0.6rem] uppercase tracking-[0.2em] text-stone-500",children:[e,u.jsx("span",{className:"text-stone-600",children:t}),u.jsx("span",{className:"h-px flex-1 bg-stone-800"})]}),u.jsx("div",{children:n})]}):null}let Tj=null;function Zoe({onClose:e}){sr(e);const t=dt(F=>F.modsOff),n=dt(F=>F.set),[,o]=X.useState(0),[s,r]=X.useState(null),[a,i]=X.useState(""),[l,c]=X.useState(()=>Tj),h=F=>c(te=>Tj=F(te)),d=X.useRef(null),m=X.useRef(null);X.useEffect(()=>{var F,te;Tj&&((te=(F=m.current)==null?void 0:F.querySelector(`[data-mod="${CSS.escape(Tj)}"]`))==null||te.scrollIntoView({block:"nearest"}))},[]);const p=lf(),_=new Map(p.map(F=>[F.id,F])),y=F=>F.required||!(t??[]).includes(F.id),b=DDn(p,t),S=p.map(F=>{var te;return{...F,chosen:y(F),on:b(F.id),blockedBy:F.requires.filter(re=>!b(re)).map(re=>{var V;return((V=_.get(re))==null?void 0:V.name)??re}),needs:F.requires.map(re=>{var V;return{id:re,name:`${((V=_.get(re))==null?void 0:V.name)??re}${b(re)?"":" (off)"}`}}),neededBy:p.filter(re=>re.requires.includes(F.id)).map(re=>({id:re.id,name:re.name})),standIn:(te=p.find(re=>re.replacesModules.some(V=>V.id===F.id)&&b(re.id)))==null?void 0:te.name}}),v=(F,te)=>n({modsOff:PDn(t,F,te)}),T=async F=>{const te=Array.from(F??[]);if(!te.length)return;const re=[];for(const V of te){if(!/\.js$/i.test(V.name)){re.push({ok:!1,text:((...__koSlots)=>`${__koSlots[0]}은(는) .js 파일이 아닙니다. 모드는 .js 파일 하나로 구성됩니다. ZIP 파일은 먼저 압축을 풀어 주세요.`)((V.name))});continue}const C=await HDn(V);C.ok&&!C.updated&&v(C.id,!0),re.push(C.ok?C.notKept?{ok:!1,text:LDn(C.name,C.notKept)}:C.updated?{ok:!0,text:((...__koSlots)=>`${__koSlots[0]}${__koSlots[1]} 업데이트를 마쳤습니다. 새로고침하면 적용됩니다.`)((C.name),(C.version?((...__koSlots)=>` ${__koSlots[0]}(으)로`)((C.version)):""))}:{ok:!0,text:((...__koSlots)=>`‘${__koSlots[0]}’ 모드를 추가했습니다.`)((C.name))}:{ok:!1,text:C.reason})}r({ok:re.every(V=>V.ok),text:re.map(V=>V.text).join(" ")}),o(V=>V+1),d.current&&(d.current.value="")},x=async F=>{await WDn(F.id),v(F.id,!0),r({ok:!0,text:((...__koSlots)=>`${__koSlots[0]}을(를) 제거했습니다. 게임을 다시 불러오면 목록에서 사라집니다.`)((F.name))}),o(te=>te+1)},I=a.trim().toLowerCase(),E=F=>[yq(F).length?"fault":"",F.warnings.length?"warning":"",F.on?"":"off"],$=I?S.filter(F=>[F.name,F.id,F.author,F.description,...pUe(F),...E(F)].some(te=>te==null?void 0:te.toLowerCase().includes(I))):S,O=NDn(),M=ADn(),H=EDn(),L=TDn(),G=S.filter(F=>yq(F).length).length+O.length+M.length+H.length+(L?1:0),D=F=>u.jsx(YDn,{mod:F,open:l===F.id,onOpen:()=>h(te=>te===F.id?null:F.id),onToggle:te=>v(F.id,te),onRemove:F.builtIn||Qoe(F.id)?void 0:()=>void x(F)},F.id),z=$.filter(F=>F.builtIn&&F.required),Z=$.filter(F=>F.builtIn&&!F.required),J=$.filter(F=>!F.builtIn),U=I?[]:O;return u.jsx("div",{"data-backdrop":"",className:"fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4",onClick:e,onDragOver:F=>{F.dataTransfer.types.includes("Files")&&F.preventDefault()},onDrop:F=>{F.dataTransfer.files.length&&(F.preventDefault(),T(F.dataTransfer.files))},children:u.jsxs("div",{className:"w-full max-w-3xl flex flex-col bg-stone-950 border border-stone-700 rounded-md shadow-2xl max-h-[90vh] overflow-hidden",onClick:F=>F.stopPropagation(),children:[u.jsxs("header",{className:"flex flex-wrap items-center gap-3 border-b border-stone-700 px-4 py-3",children:[u.jsxs("div",{className:"mr-auto",children:[u.jsx("h2",{className:"font-mono text-sm font-bold uppercase tracking-[0.25em] text-amber-300",children:"모듈"}),u.jsxs("p",{className:"font-mono text-[0.65rem] text-stone-500",children:[S.length,"개 불러옴 · ",S.filter(F=>F.on).length," on",G>0&&u.jsxs("span",{className:"text-red-400",children:[" · ",Nr(G,"fault","faults")]})]})]}),u.jsx("input",{value:a,onChange:F=>i(F.target.value),placeholder:"이름, 오류, 꺼짐 상태로 필터링","aria-label":"모듈 필터링",className:"w-48 rounded border border-stone-700 bg-stone-900 px-2 py-1 font-mono text-xs text-stone-100 placeholder:text-stone-600 focus:border-amber-500 focus:outline-none"}),u.jsx("button",{onClick:()=>{var F;return(F=d.current)==null?void 0:F.click()},className:"px-1 py-1 font-mono text-xs uppercase tracking-widest text-amber-300 hover:text-amber-200",children:"+ .js 추가"}),u.jsx("input",{ref:d,type:"file",multiple:!0,accept:".js,text/javascript",className:"hidden",onChange:F=>void T(F.target.files)}),u.jsx("button",{onClick:e,className:"text-stone-400 hover:text-stone-100 text-sm","aria-label":"닫기",children:"✕"})]}),u.jsxs("div",{ref:m,className:"overflow-y-auto overscroll-contain pb-2",children:[u.jsx("p",{className:"px-4 pt-2 text-xs text-stone-400",children:"게임은 여러 모듈로 구성됩니다. ‘+ .js 추가’를 누르거나 .js 파일을 여기로 끌어와 모듈을 추가할 수 있습니다. 모듈을 끄면 즉시 적용되지만 이미 게임에 반영된 결과는 남습니다."}),L&&u.jsxs("p",{className:"px-4 pt-2 text-xs text-red-400",children:["브라우저가 여기서 추가한 모드를 보관하지 않습니다. ",L,". 새로고침하기 전까지만 실행됩니다. ",cUe]}),s&&u.jsx("p",{className:`px-4 pt-1 text-xs ${s.ok?"text-emerald-400":"text-red-400"}`,children:s.text}),u.jsx(dB,{title:"항상 켜짐",count:z.length,children:z.map(D)}),u.jsx(dB,{title:"기본 제공",count:Z.length,children:Z.map(D)}),u.jsxs(dB,{title:"추가한 모듈",count:J.length+U.length,children:[J.map(D),U.map(F=>u.jsxs("div",{className:"grid grid-cols-[0.5rem_minmax(0,1fr)_auto] items-center gap-x-3 border-b border-stone-800/70 px-4 py-1.5",children:[u.jsx("span",{className:"h-2 w-2 rounded-full bg-red-500 shadow-[0_0_6px] shadow-red-500"}),u.jsxs("span",{className:"min-w-0 text-sm text-stone-300",children:[F.name," ",u.jsx("span",{className:"text-xs text-red-400",children:F.problem})]}),u.jsx("button",{onClick:()=>void x(F),className:"font-mono text-[0.65rem] uppercase tracking-widest text-stone-400 hover:text-red-300",children:"제거"})]},F.id))]}),I&&$.length===0&&u.jsxs("p",{className:"px-4 pt-3 font-mono text-xs text-stone-500",children:["일치하는 모듈이 없습니다. 검색어 \"",a,'".']}),M.length>0&&u.jsxs("p",{className:"px-4 pt-2 text-xs text-red-400",children:["같은 ID의 모듈을 이미 불러와 건너뛰었습니다. ",M.map(F=>`${F.name} (${F.id})`).join(", ")]}),H.length>0&&u.jsxs("p",{className:"px-4 pt-2 text-xs text-red-400",children:["mods 폴더에서 (",_q,"), 실행되지 않은 항목: ",H.join(", ")]})]}),u.jsx("footer",{className:"border-t border-stone-800 px-4 py-2 text-[0.65rem] text-stone-500",children:"추가하는 모드는 게임과 같은 모든 권한으로 실행되는 스크립트입니다. 신뢰하는 사람이 만든 모드만 추가하세요."})]})})}const gUe="https://sintention.itch.io/wayward",Ske=[{name:"Discord",what:"의견, 버그 제보, 커뮤니티",href:"https://sintention.com/discord",path:"M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"},{name:"itch.io",what:"모든 배포 버전과 선택 후원",href:gUe,path:"M3.13 1.338C2.08 1.96.02 4.328 0 4.95v1.03c0 1.303 1.22 2.45 2.325 2.45 1.33 0 2.436-1.102 2.436-2.41 0 1.308 1.07 2.41 2.4 2.41 1.328 0 2.362-1.102 2.362-2.41 0 1.308 1.137 2.41 2.466 2.41h.024c1.33 0 2.466-1.102 2.466-2.41 0 1.308 1.034 2.41 2.363 2.41 1.33 0 2.4-1.102 2.4-2.41 0 1.308 1.106 2.41 2.435 2.41C22.78 8.43 24 7.282 24 5.98V4.95c-.02-.62-2.082-2.99-3.13-3.612-3.253-.114-5.508-.134-8.87-.133-3.362 0-7.945.053-8.87.133zm6.376 6.477a2.74 2.74 0 0 1-.468.602c-.5.49-1.19.795-1.947.795a2.786 2.786 0 0 1-1.95-.795c-.182-.178-.32-.37-.446-.59-.127.222-.303.412-.486.59a2.788 2.788 0 0 1-1.95.795c-.092 0-.187-.025-.264-.052-.107 1.113-.152 2.176-.168 2.95v.005l-.006 1.167c.02 2.334-.23 7.564 1.03 8.85 1.952.454 5.545.662 9.15.663 3.605 0 7.198-.21 9.15-.664 1.26-1.284 1.01-6.514 1.03-8.848l-.006-1.167v-.004c-.016-.775-.06-1.838-.168-2.95-.077.026-.172.052-.263.052a2.788 2.788 0 0 1-1.95-.795c-.184-.178-.36-.368-.486-.59-.127.22-.265.412-.447.59a2.786 2.786 0 0 1-1.95.794c-.76 0-1.446-.303-1.948-.793a2.74 2.74 0 0 1-.468-.602 2.738 2.738 0 0 1-.463.602 2.787 2.787 0 0 1-1.95.794h-.16a2.787 2.787 0 0 1-1.95-.793 2.738 2.738 0 0 1-.464-.602zm-2.004 2.59v.002c.795.002 1.5 0 2.373.953.687-.072 1.406-.108 2.125-.107.72 0 1.438.035 2.125.107.873-.953 1.578-.95 2.372-.953.376 0 1.876 0 2.92 2.934l1.123 4.028c.832 2.995-.266 3.068-1.636 3.07-2.03-.075-3.156-1.55-3.156-3.025-1.124.184-2.436.276-3.748.277-1.312 0-2.624-.093-3.748-.277 0 1.475-1.125 2.95-3.156 3.026-1.37-.004-2.468-.077-1.636-3.072l1.122-4.027c1.045-2.934 2.545-2.934 2.92-2.934zM12 12.714c-.002.002-2.14 1.964-2.523 2.662l1.4-.056v1.22c0 .056.56.033 1.123.007.562.026 1.124.05 1.124-.008v-1.22l1.4.055C14.138 14.677 12 12.713 12 12.713z"},{name:"Patreon",what:"매달 정기 후원",href:"https://www.patreon.com/sintention",path:"M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"},{name:"SubscribeStar",what:"매달 정기 후원",href:"https://subscribestar.adult/sintention",path:"M12 1.5l3.09 6.83 7.41.82-5.5 5.05 1.5 7.3L12 17.77 5.5 21.5 7 14.2 1.5 9.15l7.41-.82z"}];function xke({path:e,size:t}){return u.jsx("svg",{viewBox:"0 0 24 24",width:t,height:t,fill:"currentColor","aria-hidden":"true",children:u.jsx("path",{d:e})})}function ese({labeled:e}){return e?u.jsx("div",{className:"flex flex-col gap-2","data-social-links":!0,children:Ske.map(t=>u.jsxs("a",{href:t.href,target:"_blank",rel:"noopener noreferrer",className:"flex items-center gap-3 px-3 py-2 bg-stone-800 hover:bg-stone-700 border border-stone-700 rounded text-stone-100",children:[u.jsx("span",{className:"text-stone-400 shrink-0",children:u.jsx(xke,{path:t.path,size:20})}),u.jsxs("span",{className:"min-w-0",children:[u.jsx("span",{className:"block text-sm font-medium",children:t.name}),u.jsx("span",{className:"block text-xs text-stone-400",children:t.what})]})]},t.name))}):u.jsx("div",{className:"flex items-center gap-5","data-social-links":!0,children:Ske.map(t=>u.jsx("a",{href:t.href,target:"_blank",rel:"noopener noreferrer","aria-label":t.name,title:t.name,className:"text-stone-500 hover:text-amber-400 transition-colors",children:u.jsx(xke,{path:t.path,size:22})},t.name))})}const GDn=`# Changelog\r
+\r
+Notable player-facing changes, newest first.\r
+\r
+## [2026-12-21]\r
+\r
+A fix-up for 2026-12-20. Names in brackets are the people on Discord who reported it.\r
+\r
+### Women patrons\r
+- Women patrons are now full characters while they are in, as visiting relatives and friends already were. You can talk to them, flirt with them and touch them, and take one to bed if she is willing. The men in the taproom can go after them too.\r
+- A married woman patron holds back for her own husband: she is slower to let another man touch her while he is in the room. You watching does not count as her husband watching.\r
+\r
+### Fixes\r
+- A save where the same lodger was in the house twice now loads with him once, in one room. Saves from before 12-20 could have this. (Krey, Mr Frisky)\r
+- A man you could not hover over or click, and whom she treated as if he were not there, is put back where the list shows him when the save loads. (Mr Frisky)\r
+- The notice on "Wait" before opening says she is with the man when she is in the room with him. Before, it said she was in another room. (Mr Frisky)\r
+- An outfit from a mod that has no top or bottom no longer crashes her pictures.\r
+- In "About other men", each condition now says what it covers. "Not in our house" means nowhere in the tavern, upstairs and the bath included, and "Not the regulars" means only men she does not know well yet. When you settle on conditions, the line now says that outside them she has no leave from you, and names her own condition if she set one. (Feel, BloodyLlama)\r
+- A woman patron or a visiting relative no longer gets lines meant for the woman working the floor, such as "I should keep working." She no longer takes a man's tip or puts things away in the kitchen.\r
+- 86 pictures that came out wrong were drawn again: 68 of women patrons and 18 of lace outfits.\r
+\r
+### How she and the men behave\r
+- A skirt that was pushed up falls when she walks to another room. A skirt or top that is off stays off, and "go up as you are" is offered only when something would still show.\r
+- When a man finishes with her and she has not come, she is left wanting: it wears on her mood until it fades or she comes, and she thinks it.\r
+\r
+## [2026-12-20]\r
+\r
+The first full release since 2026-11-09, with new pictures. It has everything from the dev builds of 12-06, 12-14 and 12-16. This section lists what changed since the 12-14 dev build; the notes for 12-06 and 12-14 are under "Show earlier releases". Names in brackets are the people on Discord who reported it.\r
+\r
+The biggest changes since 11-09:\r
+- Women come into the taproom as patrons, about one for every ten men. Her relatives and friends visit, each with a look of their own.\r
+- Many fixed waits are gone. People stay, leave or come back when they have a reason to.\r
+- Mods can change how people behave and add lines and pictures. The game zip has a mods folder with a guide.\r
+- The pictures come as one download of about 1.5 GB. It holds the pictures you will see in play and a close match for the rest.\r
+\r
+### No more fixed waits\r
+Many things used to happen again after a set time. Now it depends on the person.\r
+- "Sit with me": she stays until she has a reason to get up, such as a table waiting or a need of her own. Before, she got up after 40 minutes at most.\r
+- "Stay and help me close": she stays until you have closed up, not a set 45 minutes.\r
+- She keeps clear of a loud drunk while he is loud, not for a set 45 minutes.\r
+- She reaches for you, or turns to her family, when she wants to, not after a fixed 4 hours (you) or 1 hour (family). Patrons and visiting family start things the same way, not once every 45 minutes.\r
+- She speaks up on her own when she feels like it, not at most once every 15 minutes.\r
+- Her ask to try something new comes back after she has had the step you allowed, or about 10 days after a no.\r
+- Her ask to be sent up comes back as her urge builds, sooner for a forward woman. After "It's yours to decide" she waits 3 to 6 days instead of exactly 4.\r
+- Something she only hinted at comes up again when it weighs on her: a heavy one in about a day, a groping in about 4 days. One that no longer weighs on her does not come up again.\r
+- A man tries again with her as his want builds, sooner when he is drunk or bold, not after a set time. The same goes for her beckoning a man, a watcher reaching for her, and a man she told to wash coming back washed.\r
+\r
+### How she and the men behave\r
+- Sending her to "Whoever she likes" now sends her to the man in the room she likes best. Before, it picked the boldest man, even one she had asked you to deal with.\r
+- While you watch a man with her and press "Let it be" or "Go on.", the same few lines no longer repeat every minute. A minute with nothing new to say stays quiet.\r
+- A man who has already gone far with her wants to go further, even when she is not quite his taste. Before, a lodger could have her hand and mouth night after night and almost never go on to sex.\r
+- "Go on. But you don't touch him." now holds: the man no longer does the act you ruled out. (AirStyles)\r
+- She no longer blames you for a night that stayed inside what you agreed in "Other men", and stops asking how to handle the men once that talk has settled it. (Krey, Makinola, rawrtortle)\r
+- A visiting relative no longer walks into your room when the door is shut. When someone catches you with a woman, whoever started it gets the blame, not always you. (BloodyLlama, Krey)\r
+- A woman who says she will stay in your bed sleeps in it. A visiting woman does not take a man to the bed her sister is asleep in. A visiting woman you have not asked into your bed gets a spare bed for the night. (BloodyLlama, Krey)\r
+- A patron's wife who sees him grope the woman of the house is shocked and thinks less of him. Before, she reacted like a stranger. (rawrtortle)\r
+- When your wife sees you try something with another woman, a grope now counts at least as much as a kiss, and a touch the woman pushed away no longer counts almost as much as sex. The log says when she pushes you away. (rawrtortle)\r
+- When she leaves the counter with a man, the line says what you can see her do, not what her going means.\r
+- You no longer have to talk her into wearing a dress she bought for herself. Before, about one wife in four refused the dress she had just bought. (Emotionally Intense Cow)\r
+- Stopping after she came counts as a good night for her, not as leaving her wanting, and the line no longer says "Already?" (Macronomicon)\r
+- The next day, a night with you or on her own is no longer reported as news about a man. (Spartan6669)\r
+- When a lodger comes down for the day, she leaves his bed first and goes back to her own, and the log says so.\r
+- A dress she was stripped of stays on the bathhouse hook. Before, she was dressed in it again by the tub.\r
+- The morning after, her coming back from the lodger is news only if you were asleep when she came back.\r
+- A woman patron is never called "he", including when she asks if the talk about your wife is true. (Krey)\r
+- Clicking a woman patron shows her picture in the picture box. Before, it kept showing your wife.\r
+- A married couple of patrons share his family name. A byname like "Redbeard" stays his alone. (Severyx)\r
+- The same man can no longer be booked into both rooms, or come back for a room while he is already in the house.\r
+- A relative who sees the same thing again no longer comes back with a complaint you already answered. Something worse, or a broken promise to them, still brings them back. (GM, Blux)\r
+- Her card counts every time she came, not once per encounter. Old saves keep the counts they had. (Severyx, auamoti, Spartan6669)\r
+- The collector does not take a bath or a seat at cards while he waits for her. (GM)\r
+- The collector's room has a door you can knock on, peek through or open, like any other man's. Men from the taproom no longer wander in, though they may knock.\r
+- A shut door now blocks sight both ways. Before, from the bathroom you could still see the taproom. You can still hear through it.\r
+- After she hands over her smallclothes on a dare, she changes into her own dress instead of fixing a sheer outfit every minute.\r
+- A loyal wife no longer sits at a patron's table when you leave her wanting all week. A wife who is not so loyal is unchanged.\r
+- With her sister watching, she does not open her top for the room. Anything she does for the room on her own now needs her to want it, not just go along.\r
+- She does not touch herself where others can see unless she likes being watched.\r
+- After she says "I'm not going near him", sending her to him again gets a no, and the reason she gives is the real one.\r
+- A shy wife who would only go along does not wake you with her hand. A wife who wants you starts things with you even when she is shy.\r
+- After you tell her "Not now", she does not reach for you again a few minutes later.\r
+- When you and your wife have sex where others can see, only men who don't mind it show they are watching, with remarks or by reaching over. Those who mind make no show of it.\r
+- Fingering lines no longer put her hand on him, and handjob lines no longer have him stroking himself. (Krey, rawrtortle)\r
+- Lines about what you see say who and where, and no longer name a body part you could not see or what a man is thinking. When she breaks off, she is called exposed only when something of her shows. (Krey)\r
+- When she turns down something you said, her answer no longer says you reached for her. Her lines no longer promise the rest of the night, and she does not praise a good night when the room is empty.\r
+\r
+### Magic\r
+- Spells that strengthen, weaken or rouse her now grow with your power and cost mana to match. A moderate spell takes about a quarter of your mana. Before, even a strong caster could barely move her. The spell's setup says how much will take hold and when your spells have worn her mind.\r
+\r
+### Your day\r
+- Answering her look with "Go on." while you clean now stops your cleaning. Before, you kept cleaning for 14 more minutes. (Krey)\r
+- A man who starts something with her ends her card game. When you leave the card table for a chore, the next hand is dealt without you. (Krey, rawrtortle)\r
+- Undo now reaches back past the trade window and the look picker. (rawrtortle)\r
+- On her card, desire for you, tenderness, pride and each of her wants now say what they do. Before, a want showed its code name. (Zehir)\r
+- Women patrons now come in at the share set on the world page. Before, there were about half as many. Old saves catch up.\r
+- A woman patron's name is pink in the patron list, on her card, in the potion and spell lists and on the map.\r
+- A page you take back out of a trade is not charged. (Hennek)\r
+- A patron who stops to watch her with a man can still be greeted and served. One who follows her out of the taproom keeps his patience until he is back.\r
+- If you greet a man and then stand about, she takes his order. While you are greeting or serving another table, she still leaves your men to you.\r
+- With "Look after yourself" on, you no longer walk off to eat or to the privy while a pot is cooking, so it does not burn.\r
+- In the Touch menu, each touch shows her answer to that touch. Before, it could show a yes to a touch she had refused or never been asked for.\r
+- The bar shows the week's whole bill, rent and upkeep included, and Stock Up says when buying will leave you short of it.\r
+- The brew window says in plain words how a potion takes, and a greyed-out button says why it can't run.\r
+- Wording: Open Early says customers start coming at 5pm, a patron is "him" or "her" when greeted and served, 9am is morning, phase headings no longer give a time, the end of a day reads as a sentence, and her card no longer says "She agrees" when nothing was asked.\r
+- Display: the change under her portrait shows whole points, the cooked count sits beside food in the top bar, shelf space when foraging shows whole numbers, foraged willow bark is no longer coloured as a rude line in the log, and on a phone the action buttons no longer sit against the screen edge.\r
+\r
+### Autoplay\r
+- The husband keeps going with what she said yes to. Before, he often stopped after the first minute, so she rarely finished. (Zehir)\r
+- The husband no longer steps in only to walk away, over and over. (rawrtortle)\r
+- The husband can go foraging or hunting on a quiet morning. (rawrtortle)\r
+- After she says yes to something short of a night together, the husband no longer asks her for the same thing over and over. (Sin)\r
+\r
+### Pictures and the image server\r
+- Make pictures ahead draws the most-shown pictures first. You pick how far down the list to go: enough for 90%, 99% or 99.9% of what play shows, all, or a number, each with its picture count and time. It replaces "Her set" and "What the other wives have", and works for a wife you built or a mod's character, even with no starter pictures installed. (Blitzidus)\r
+- Make pictures ahead: the wife you are playing can always be picked, and a greyed-out Start says why. (BloodyLlama, Makinola)\r
+- The image server refuses a queue of more than 100,000 pictures, and Make pictures ahead shows the reason.\r
+- The game opened from a file on disk reaches the image server again in Chrome 158. Before, it said the server was not found and no installed pictures showed.\r
+- Visiting relatives get a look that has pictures while one is free. Before, about half of games showed relatives in stand-in pictures.\r
+- Two of the looks a relative can have, Gwen and Beatrice, have new faces that are drawn more clearly.\r
+- An installed pack says whose pictures it holds, and warns when none of them can show in your game. (BloodyLlama)\r
+- When a moment's picture is not drawn yet, the stand-in never shows more than happened. Before, a hand on her shoulder could be shown as a breast grope. With no close match, you see her everyday picture. (Davos)\r
+- In her pictures, underwear her skirt still covers is not drawn. (Krey)\r
+- Her lace bra with the straps loosened is drawn as a bra, not as an open shirt.\r
+- When her clothes are moved, her pictures still leave out what the outfit rules out, such as belt loops. (Severyx)\r
+- After a power cut, the image server finds its pictures again. (Saylas)\r
+- The image server says which settings file it read and what it draws with. (Spartan6669)\r
+- A picture pack says what it leaves out and why. On a phone, a pack whose pictures can't be found says the browser may not be able to open a folder next to the game, and gives the address to use. (Royalgunner, Insane)\r
+- The man in a shared bath is drawn as a man, not as a second woman.\r
+\r
+### Saving\r
+- In a browser that keeps nothing, such as Brave or Edge on strict settings, the title screen and game bar now say so and what to do. The save menu no longer crashes there, and Save to a file still works.\r
+\r
+### For modders\r
+- A picture pack's outfit, or one a mod adds with addOutfit, can list its pieces. Trousers and shorts are never drawn with a lifted skirt, and an outfit with its skirt off is drawn in what is still on. (SharkBait, Martino, rambo50)\r
+- A mod can add an option to a menu by its name: event cards, her talk menus and "She said no", Other men, Money from the men and What if, her dare lists, a man's scene with her, Go out and Who goes, a game situation, the confrontation, the sex scene's list, and the outfit, dishevelment and back-room door moments.\r
+- A mod can add a dare to one of her dare lists or change one on it. addDare's warning points there.\r
+- A mod can change or take away an option already on a menu, the game's own or another mod's.\r
+- A mod can draw a picture of its own, from its own words, and show it in her picture box for a while. It can keep a picture under its own key, and give her a state of its own that changes her pictures. A mod may not draw anyone under 18.\r
+- A mod can put a small button beside a log line, and take its situation away without a reload.\r
+- Undo after \`wayward.reroll()\` goes back to before the click, its dice included. (ChulozN)\r
+- The collector's visits, terms and words can be changed by a mod.\r
+- The dares, paid offers and the game's reasons each have their own API now. The old calls (addDare, replaceDare, addDareFamily, dareText, addOffer, replaceOffer, gameReason, gameReasonIds) still work in this build with a warning in the console, and are removed after this build.\r
+- A mod the browser will not keep says so on the Modules screen.\r
+- A picture filter is told who is in the picture, so a mod can give the husband his own look. Before, his pictures and a patron's looked the same to it. (黄毛, Lazeran)\r
+- A mod can read how well she lies, how she confesses, whether she tells, and when she asks not to be left alone, and tune whether she tells. (ChulozN)\r
+- A mod can ask whether the game lets a patron go after her, with \`wayward.fn('patronMayPursue')\`, instead of copying the rule. (ChulozN)\r
+- The tavern's own rules have an API: a mod can read a man's chance to flirt and how a repeat bath service is cut, clear the repeats, bring a regular back, and tune how long the lodger stays. (ChulozN)\r
+\r
+## [2026-12-14] (dev release)\r
+\r
+Changes since the 2026-12-06 dev build. A dev build is the game only: keep the pictures you have. Names in brackets are the people on Discord who reported it.\r
+\r
+### Women in the taproom\r
+- Women now come in as patrons, about one for every ten men. Most are locals, and some come with a husband or a man they travel with. They drink and talk. Nothing intimate happens with them yet, and they are not part of baths or dares.\r
+- The world page has a "Women patrons" setting: None, Few, Ordinary, Many, or Half as many as men. None keeps them out. Choosing a kind of world sets it back to Ordinary.\r
+- Each woman patron has her own face and portrait.\r
+- Lines about a woman patron say "she". She is not shown eyeing your wife.\r
+\r
+### How she and the men behave\r
+- A man no longer waits a fixed hour between flirts. How soon he tries again depends on how much he wants her, how drunk and how bold he is, and how she answered him last time. He never says the same line to her twice in one visit. When you step in, even a bold drunk man backs off for a while. (trueneutralpaladin)\r
+- After she says no, a man is no longer blocked from asking again for an hour. A fresh no puts him off, and less so as time passes. Your own menu still greys out an act she refused for an hour.\r
+- A man she met this evening stays a stranger to her all evening. Leaving and coming back the same night does not make her know him better.\r
+- When a man she met tonight offers her money, her hidden leanings no longer make her more willing. They count once she has met him on an earlier night.\r
+- Your word counts for more with a wife who likes being told what to do. A shy one may now agree to go up to a regular's room when you tell her to.\r
+- Right after sex she enjoyed with a man, she is more likely to spend the night with him. Before, how it went made no difference.\r
+- When you suggest she go to a private room with a man, she can now say no. Before, she always went.\r
+- Every dare now has a limit on how far it raises her openness. Some had none.\r
+- The collector no longer keeps at the same thing with her for over an hour. He loses interest and his visit ends.\r
+- When a woman who is not your lover lets your hand stay, the touch now goes ahead and its picture shows. Before, she said yes and nothing happened.\r
+- Lines like "the walls are thin" are said only when someone else is in the house.\r
+- In a drinking game she now drinks for real. Each round is a cup from your stock, on the man's tab. Before, she stayed sober.\r
+- Bath services: the same service for the same man gives a tenth of its bonus the second time in a visit and nothing the third. A different service, or the same one the next night, gives its full bonus. A service she agrees to no longer logs a refusal line.\r
+- When she climbs into a patron's bath without being asked, she undresses first.\r
+- Sent up after closing to look in on the lodger, she talks to him at his door. Before, the game put her in his bed.\r
+- A visiting woman who went home drunk, worn out or cross comes back on a later day rested, sober and calm. Before, she came back as she left.\r
+- A relative who goes home leaves her task. A patron's row no longer names a woman who is not in the house as the one serving him. (Walker)\r
+\r
+### Talking to her\r
+- After she answers, you are back where you were. You no longer click Back to get out.\r
+- Talk with a visiting relative or friend no longer offers tavern topics, dares about the job or talk about your marriage. She is thanked for her company, not her work.\r
+- Undo after picking a talk topic from her card goes back to before the click, not into a menu you never opened.\r
+- "Talk about..." stays on your wife and no longer jumps to her sister.\r
+- She offers her purse once for each rent, not again after "Keep it, we'll manage."\r
+- A remark about her clothes lasts 30 minutes, like every other remark.\r
+\r
+### Your day\r
+- "I understand" on news of her with a man no longer also runs "Keep at it until done". You choose: go back to the chore, or go to her. (faualia)\r
+- Potions can be given before opening and in the bedroom. (Walker)\r
+- A sleeping or befuddling draught slipped into her drink can be noticed.\r
+- The bathroom and the bedroom have a Wait card.\r
+- While a question waits, the preparation buttons are greyed with "Answer the question first." "Put up a bill" says why it can't be used before you click it.\r
+- The week's bill shows your purse as it is when the collector knocks.\r
+- The collector's pay button says how much counts as paying, and that paying less costs fame. (Speed, jonnie)\r
+- The shop sign can be painted over plain. (Walker)\r
+- The shop names every act each of her paid lines covers. (GM, faualia)\r
+- With proximity on, you now see lines from the patrons in your room, including the men you are serving, while she is in another room. (rawrtortle)\r
+- You can use the privy while your wife is in the tub, and bathe while she is at the privy. Anyone else in there still keeps you out.\r
+- Magic: a skilled caster has more mana. A moderate spell takes under a fifth of it at any skill. A beginner's mana is unchanged.\r
+\r
+### Screen\r
+- The status bar never scrolls sideways.\r
+- A hover card closes when the mouse leaves it.\r
+- A click that starts inside a window and ends on the dark area around it no longer closes the window.\r
+- Saving says "Saved to Slot N." and stays open.\r
+- Esc goes back a step before it opens the menu. On the new-game screens, Esc is Back and Enter is the main button. (Spartan6669)\r
+- Greet, Order, Serve and ✕ on a patron's row no longer open his talk menu. (Spartan6669)\r
+- Browser storage no longer keeps growing. The play log is capped, and the storage meter has "Delete the play log". (Carmine)\r
+- The new-game sliders, "Several men" and the six abilities say what they do. The encyclopedia has an entry for Forbidden, one of her tastes. (Cat55, Theobald, Thomas, Random_Austin)\r
+- Her six abilities add up to exactly 300.\r
+- A sex scene card with no scene no longer locks the game. (Scoptophil)\r
+- The title screen no longer shows a red error for a missing header picture. (Edheldraug)\r
+\r
+### Pictures\r
+- When a woman has no picture of an act, the game shows her nearest act of the same kind, or else her everyday picture. The faceless stand-ins are gone.\r
+- When she has left her neckline open, her everyday picture shows it.\r
+- At the privy she is on a wooden seat. Washing, she showers. Out in the village or at the market she is shown outdoors. At the clothier's she is indoors.\r
+- When her top is down or her skirt is up and there is no such picture of that dress, the game shows another dress in the same state rather than showing her dressed.\r
+- Out cold has its own picture.\r
+- A ready picture shows at once, not up to 2 seconds later.\r
+- When a picture fails, a line under the portrait says why. A stopped image server stops showing as connected.\r
+- Pictures the image server already made stay in the game when it is off.\r
+- Fingering no longer draws him with a third arm. (Krey) The faceless man no longer gets her face or clothes. (Gu1never) Her skirt up is not drawn as held up. (Cat55) No bucket in the bathhouse. (SharkBait)\r
+- Make pictures ahead of time opens on the wife you are playing. "Her set" is the first choice: about 400 pictures for one woman. (BloodyLlama, Mr Frisky)\r
+- The picture summary now says how many the image server already had, so the missing and queued counts add up. (Saylas)\r
+- The image server needs no custom ComfyUI nodes. Picture tags reach ComfyUI as plain words ("hand under clothes", not "hand_under_clothes").\r
+- The roster look Clemence is now called Isobel. Saves and pictures keep her.\r
+- The roster looks Agnes, Hilde and Maud are no longer used.\r
+\r
+### Modules (mods)\r
+- A mod can add an outfit, a wife type for a new game, a hidden leaning, a situation, lines for her and the patrons, and buttons and panels in set places.\r
+- A mod can read the game's functions and tables, share values with other mods, replace part of another mod, tune some of the game's rolls, change a picture prompt by group, and answer the picture lookup first.\r
+- A mod can fix a save as it loads, and set an order with other mods it works with.\r
+- A mod can decide her answer. A yes it forces over her no plays as pressed on her, not as her own wish.\r
+- A mod's scene, outfit change or undress now happens. Before, the game dropped it without a word. (ZendSend)\r
+- A mod reads the game but changes it only through the api, and it can never stop a new game. Each mod panel has its own error guard.\r
+- The Modules screen opens on the last module you had open, lists clashes on both sides, and says how to update a mod added with + Add .js. (Severyx, airpain_, Walker)\r
+\r
+### Other\r
+- Many smaller fixes.\r
+\r
+## [2026-12-06] (dev release)\r
+\r
+Changes since the 2026-11-30 dev build. A dev build is the game only: keep the pictures you have. Names in brackets are the people on Discord who reported it.\r
+\r
+### How she and the men behave\r
+- A man who has not washed is a turn-off. She tells him "I can smell you. Not before you've washed." It is nothing personal: he comes back washed within the week, and her answer is what it would have been.\r
+- The same goes for you. An unwashed husband is wanted less for anything close, and when that alone decides it she says to go and wash first.\r
+- "Likes Cheating" now shows. Out of your sight she is bolder with another man, for touching as well as sex. Where you can see her she is a little quieter. (Gu1never and three others)\r
+- A bold woman holds back less the first time she does something with a man she already knows, and she reaches for a man she wants. A man she met that night still gets none of it: a stranger does not kiss or undress her on day one, whatever her traits.\r
+- A man who got far with her before no longer walks in and starts where he left off. He flirts first, then goes back to where they were. (Gu1never)\r
+- A man flirts with her at most once an hour, and not again that night once you step in. (trueneutralpaladin)\r
+- After she says no to a man's hand, his excuse for the same thing ("That's gaping on you, let me just") is much less likely to fool her that night.\r
+- A step-sister, a relative or a woman you employ who has a taste for the forbidden is more excited by each act with you.\r
+- An act you said she could do no longer costs her shame and your trust as if she had crossed your line.\r
+- Thigh job, rubbing, ass worship, doggy style, footjob and spooning count as a line crossed with another man, like the other acts.\r
+- "Sit with me" keeps her at your table. She no longer ends up upstairs with a patron while the game says she is sitting with you. (Kamini, Speed, Nipsulai)\r
+- After closing she goes back up to bed after a privy trip, or when she is left downstairs. (Shadow, Anonio333)\r
+- A visit to her mother, her kin or the village women fills her need for company. (Speed)\r
+- Thanks, compliments and sitting with her no longer annoy her while she wants company. Repeating a topic only wears on her when it fills nothing she needs. (five reporters)\r
+- A bold wife short of coin buys the next dress up. She no longer waits weeks saving for the most revealing one. (Anonio333)\r
+- She warns you about the collector only if she saw him. (Anonio333)\r
+- Asked how the house is doing, she says the rent is in hand only when the purse covers it. (Speed)\r
+- In a step-sister game her mother is your step-mother and talks like one, not like a woman you employ. (alexandert1983)\r
+- Her mothers can be pursued.\r
+\r
+### Talking to her\r
+- Never mind is on every page of her card, and the longest descriptions are shorter. ("too many menus and submenus": five players)\r
+- An ask made too often says when it is ready again, on her card and in the talk menu. (alexandert1983, Gu1never)\r
+- "Other men" has a new top line, "Anything, if you want him.", which covers rough sex and anal. Her card lists what you have said the way she reads it. (Emotionally Intense Cow)\r
+- When she names one man, she says "Only him.", and the button says you are agreeing to her condition. (Gu1never)\r
+- Every page of "Other men" has a way back that changes nothing: "Forget I said it." (faualia)\r
+\r
+### Your day\r
+- A chore is not stopped by your own needs, and after a privy trip you go back to it. A 20-minute clean no longer takes two hours. (Emotionally Intense Cow, alexandert1983, GM, Mr Frisky)\r
+- "Until needed" stops when a man walks in. An hour of Work no longer stops each time she changes rooms. (Gu1never, Emotionally Intense Cow, Anonio333)\r
+- Scrubbing the taproom costs less energy: an hour is now cheaper than the shortest hunt. (Anonio333)\r
+- The privy and food say "You've just been." or "You've just eaten." when there is nothing to gain. (faualia)\r
+- Her stall or her calling at the door no longer blocks your Stock Up. (pewpew, Speed)\r
+- Stepping into her talk with a man puts your broom down. (faualia)\r
+- At the clothier you see her again after she has been out on her own. (Kamini, Nipsulai)\r
+\r
+### Trade and the house\r
+- A barter that sells to make room on a full shelf now gives you everything you paid for. (Speed)\r
+- A deal worth less than half a gold is no longer free. What you owe rounds up. (Smiley Boy, Gu1never)\r
+- The clean number says on hover what cleanliness does. (Emotionally Intense Cow)\r
+- A lodger out at his work shows on his room as out, with the hour he is back. (JUSTICEJUICE)\r
+\r
+### Scenes\r
+- You can switch between two acts in both directions, vaginal to anal included. (Walker)\r
+- Your arousal no longer goes flat for the rest of a scene after many lighter acts. A move wears out in its own act only. (Gu1never)\r
+- With your wife and her sister in the house, your kiss or touch on your wife is no longer played on the sister. (Hennek)\r
+- The alert for a sister's time with a man names the sister. A touch she let pass in silence reads "she went still and said nothing", not "over her no". (Anonio333)\r
+- The ✓ on a row reads "done before", not "done". A dare with another man no longer carries a ✓ from your own nights with her. (faualia)\r
+- "What the town says" no longer hides her question behind it. (faualia)\r
+\r
+### Screen\r
+- Her line in the people list wraps and is no longer cut short. (Anh)\r
+- The colour around her portrait is named under the picture: upset, unhappy or worn out, with the reason on hover. The coloured dots beside the men say what they mean on hover. (Gu1never, Speed, GM)\r
+\r
+### Pictures\r
+- The women around her (her mother, sister, friends) have fixed looks, and you pick one when you first meet her. Each look has three dresses.\r
+- When a woman has no picture of an act, the game shows one with no face from her body type, in her build, skin and hair colour, and after that her everyday picture. Kisses, her mouth on him, her climax and any act that shows her face are always her own pictures.\r
+- When a patron starts sex, her skirt is up and her underwear aside in the picture. (Krey)\r
+- Flirting pictures show him flirting, as the text says. (Nova)\r
+- Kiss pictures always draw a man and a woman. (Shirobine)\r
+- The green linen kirtle draws as a green dress.\r
+- An outfit that names a garment the game does not know no longer stops the game. (Severyx)\r
+- No console error when your picture folder has no pictures-v2.json. (Gu1never)\r
+- The image server takes workflows you install yourself.\r
+\r
+### Modules (mods)\r
+The Mods screen is now "Modules". The game's own content is moving onto the same api mods use: its acts, her gates, dares, paid offers, the world and her people are built-in modules. Api version 2 breaks older mods. See REFERENCE.md in the mods folder.\r
+\r
+- The mods folder has a guide that walks a first mod from file to screen, an example mod, and types (wayward.d.ts) so an editor checks your mod. Every example in the guide loads.\r
+- A mod's ids must start with the mod's own id.\r
+- A save records the modules it was made with. Loading it turns them on, and asks first if one is missing.\r
+- A mod can keep its own data in the save. It goes with export, load and Undo.\r
+- New for mods: act inside the player's click before it happens (beforeAction), do an action, undo, pass time, repeatable random numbers, hear every change and every minute, add or replace dares and paid offers, tune one of the game's acts, read a woman's look, add a page of its own, add events, notices and choices, label the picture buttons, set a picture's seed, and give a gate of its own her words for a no and a what-if.\r
+- A mod can require another mod and a version of it. One that failed to load turns off the mods that need it, and the screen says which.\r
+- The Modules screen is a dense list made for twenty or more, times each module on every click and names a slow one.\r
+- A mod's change made as it hears an action is undone with that action. A mod's random numbers no longer change what Undo and the same click give. (Gu1never)\r
+- A mod's gates show in the acceptance inspector. Crashes and gaps from ZendSend's dev2 report are fixed: the loader, hooks, console writes, the picture filter's cache and a patience value above its maximum.\r
+\r
+## [2026-11-09]\r
+\r
+Fixes for what you reported on Discord since 11-01.\r
+\r
+### She and the men end up where they should\r
+- She no longer stands in the bathhouse all night "putting her clothes right". She dresses and comes out to the floor.\r
+- Party guests who walk out of the back room leave the party. The party stops calling her to the back room for them, and no longer says they left while they sit in the taproom.\r
+- A lodger who checks out in the morning leaves in the morning.\r
+- A lodger's time with her finishes after you step out, after closing too.\r
+- A lodger who followed her to another room walks back. After closing he goes to his own room.\r
+- When you sent her to a man, she comes back to the room you are in, and the line says which room.\r
+- If the room a man asked for is taken, the log says so before they go somewhere else.\r
+\r
+### Who is watching\r
+- Lines about the bar, the tables and the hearth only appear in rooms that have them. She no longer "puts the bar between you" in the bedroom.\r
+- A man who joined in is not counted as watching. One man watching is named, not called "the room".\r
+- An empty taproom with the doors shut is private.\r
+- Opening the back room on a party she isn't at costs nothing.\r
+\r
+### What you see and know\r
+- Walking in on her mid-act stops it however you get there, including clicking her from the kitchen.\r
+- What you see through the gap of a shut door counts as seen. It shows in proximity mode and you can bring it up with her.\r
+- Awake at night, you can walk the house and go to a door.\r
+- Going to bed after she knocks at dawn no longer sleeps through to the next day.\r
+- The morning after names the act that happened, and only a night you know about.\r
+- The collector's closing line says what he did, then what came off the debt.\r
+- If you saw a man start with her and then left the room, she no longer asks why you watched what came after.\r
+- "About what happened..." now names the man, or her clothes. It no longer appears for something you could not see.\r
+\r
+### In bed\r
+- When she grinds on you or gives you a lap dance, you can ask for sex. She can still say no.\r
+\r
+### Numbers that matched the words\r
+- Saying yes when she asks you to sit with her, or kissing her back, no longer shows as "you brushed her off".\r
+- A drink she sets aside is no longer described as drunk. A drink she takes raises how drunk she is.\r
+- Her climax in one act still counts after you switch acts.\r
+- Latitude no longer shows NaN after a reload.\r
+- A man's purse never goes below zero. At cards, a man who can't pay the ante sits the hand out.\r
+\r
+### Pictures\r
+- With the image server running, a picture you thumbs-down no longer comes back in other scenes.\r
+- Cream-coloured clothes no longer come out as whipped cream.\r
+- Facials show on her face.\r
+- Kisses, and scenes with you, always draw a man as her partner.\r
+- The image server's review page shows a redrawn picture as undecided again, and works when opened from disk.\r
+- Share works with an older image server, and says why when it is refused.\r
+- A missing picture pack no longer shows up as "Unexpected token '<'" errors on iPhone.\r
+- Going Back before a new picture finishes now shows the right picture again.\r
+\r
+### Screen\r
+- Patron buttons wrap instead of being cut off in a narrow pane.\r
+\r
+## [2026-11-01]\r
+\r
+Hey all, thanks for playing Wayward! This month I've been working on allowing contributors to add new characters into the game and to allow for multiple relationship types between the player and the main female character. I'm trying to generalize things so that the game engine will make for a good sandbox experience. I want more female characters to be in the game at once and I'm working towards that. But before that can happen we really need behavior and interaction between characters to be built in a way which can scale. A lot of my thoughts move towards this goal of creating systems which will scale properly. At the same time I have to stay reasonable with the amount of work I take on. :) Lots of people in Discord have been sharing feedback and reporting issues they find and truly that is extremely helpful. You all collectively have more experience playing the game than I could ever have. Thank you for your support! :)\r
+\r
+There are many things I could do next. The primary goal for me should be to make it more interesting to play. I've played it a lot and keeping it refreshing for me means keeping it refreshing for you. (ideally) That said - modding is something which directly helps keep the game enjoyable so I'll keep this in mind as I work. If my new features are built on a framework which supports modding in some way - excellent.\r
+\r
+Below is a generated changelog of what is in this release. :)\r
+\r
+### Who she is to you\r
+- New game: she can be your wife, sweetheart, step-sister, old friend or a woman you employ. Anyone but a wife has her own room.\r
+- She answers your advances, dares, compliments and questions as what she is to you. A step-sister is shocked, a friend awkward, an employee reminds you she works for you. Push too far and she is offended.\r
+- How much your word about other men counts depends on how close you are. A woman who isn't committed to you owes you no account of other men, and is embarrassed, not guilty, if you walk in on her with one.\r
+- A step-sister, friend or employee can become your lover, and either of you can ask. Until then you can ask to stay the night in her room, and she may knock at your door.\r
+- An employee is paid every Sunday and quits if you miss three weeks.\r
+- Any woman can fall for a patron and become his lover.\r
+\r
+### Her own standards\r
+- Her own nature holds her back with any man, you included. A modest or strictly raised woman won't give a stranger a handjob or sex in her first weeks. She gives way over time to a man she comes to know and want.\r
+- Your ask can offend: sending a prudish wife to a stranger costs you trust, not only a no.\r
+- She picks her dress for the floor by what it shows and whether she likes being looked at. She never picks lingerie or night wear for the floor herself; you can still ask.\r
+- A wife made to stray, or one who likes being watched or likes the thrill, loosens sooner. The loyal wife is unchanged. A wife who resents you can refuse a kiss, a look or sex.\r
+- More than one man on her at once weighs on a modest woman afterward.\r
+- Saying the same remark, dare or topic again and again stops changing her after the first few times.\r
+\r
+### Same ask, same answer\r
+- She gives the same yes or no to an act however it reaches her: asked outright, from the scene menu, as a dare, after sex, or at the back-room door when you leave it to her. Some routes used to talk her into what she refused when asked.\r
+- Asking her into a dress is as hard as asking her to show what the dress shows.\r
+- Waving a man over or nodding at an offer counts as far as your word counts with her. A wife who resents you may go the other way.\r
+- When she says yes, it happens. Several yes answers (taking the lead, getting on top, a non-wife's yes in bed) used to do nothing.\r
+\r
+### Doors and private places\r
+- She picks where to take a man: the back room, her room, an empty room upstairs, a lodger's room. She can turn down the place he names. A wife may take a man to your bed, though it takes a great deal.\r
+- Every shut door gives three choices: knock, peek or open it. Open it on an act and you see what is happening, then she decides whether to stop.\r
+- Walking into her room or her bath unasked annoys her, more at night and the less close you are.\r
+\r
+### Patrons and their money\r
+- A man's money carries over between visits. He can't offer or spend more gold than he has, and leaves when it runs out. Rent comes out of a lodger's own purse.\r
+- Men order another round while you are out, as they do when you are in.\r
+- A man who wants her minds what he sees: another man's hands on her, or her warmth with you. He competes for her, and stays to watch.\r
+- Men make offers as often whether you are in the room or out. An offer she didn't want can annoy her.\r
+- She keeps a share of the tips men leave her. You set the share in the afternoon panel.\r
+- Reported on the prerelease: renters come back down after a visit, a man who followed her to the back room walks back out, and a visit counts once a night.\r
+\r
+### Your days and nights\r
+- You sleep a normal night, about 7 to 8 hours from when you lie down, and can forage, hunt or go to town from early morning.\r
+- Energy wears down over the whole waking day, not only with the doors open.\r
+- Closing early no longer ends the day on the spot. The night ends when you call it.\r
+- Cleaning, cooking, washing and studying the grimoire pass minute by minute, and you can stop early.\r
+- One "Go out…" button holds every way of leaving. Foraging and hunting let you aim for common or rare finds, and a summary lists the trip.\r
+- The tavern keeps running while you are in bed with her. Go to bed before her and she tells you in the morning what happened, unless she keeps secrets.\r
+\r
+### What she says\r
+- Drunk, her words run together; past drunk, she slurs. A woman with low wit talks simply. Broken grammar now comes only from weakening her wit with magic.\r
+- "How are you feeling?" and "How was your night?" are answered from her day: the crowd, the takings, what is on her mind.\r
+- "Tell me everything" is told one act at a time. What she softens or leaves out depends on how honest she is.\r
+- Her lines no longer mention a bed where there isn't one, or put her beside you when she slept in her own room.\r
+\r
+### Pictures and characters\r
+- "Build a character" can set her personality and how closely her face is kept from picture to picture, and has new body shapes.\r
+- Players share image sets and characters they built in the #image-sets channel on our Discord (link below).\r
+- Image packs on the title screen add a character another player built. Share zips up yours with her pictures, and Pictures draws her pictures ahead of time.\r
+- A character you built keeps her look in every picture, scenes with men included.\r
+- With the image server running, the closest picture shows at once and the exact one replaces it when drawn. A stand-in never shows more of her than she is showing.\r
+- Many picture fixes: what each finish leaves and where, tidy or disheveled clothes, the Barmaid's Corset, square pictures, the image server on Linux. Thumbs-down redraws straight away.\r
+\r
+### New\r
+- Tell her "I didn't like that" after a patron's hands on her, or ask to join her and a patron.\r
+- "About the men…" in Talk sets go on or don't for each act. "Be more discreet" keeps her out of the room's sight.\r
+- On "What is she like?": a Caution trait, and a band past "Strays" where she craves it.\r
+- Keys 1 to 9 press popup buttons. Space works as Enter. Panes fold to their headers.\r
+- A 24-hour clock setting. Browser saves take about a tenth of the space, and you choose how many autosaves to keep.\r
+- Hides sell to more buyers. Storage can throw things out.\r
+\r
+### Fixes\r
+- Popups that appear on their own ignore clicks for half a second, so a stray click no longer throws out the collector.\r
+- The collector no longer raises the debt when she steps out to serve, and taking his crew shift no longer settles his week.\r
+- What you took off her in the bedroom goes back on before she goes down to the floor.\r
+- Proximity mode no longer shows what you can't see.\r
+\r
+## [2026-10-04]\r
+\r
+### Changed\r
+\r
+- Errands, the brewing bench and the night pass by waiting (1 / 5 / 15 minutes, Enter until done). Anything that needs you stops the wait.\r
+- Dancing pays by how much she shows, at most half his purse, and tires her.\r
+- A dirty taproom lowers how well men feel served, sends some back out the door, and wears on her mood.\r
+- Her wit no longer grows from catching tricks.\r
+- At night in the lodger's room, the pictures show his bed.\r
+- When she is half bare or naked in the room, men now stare and remark on it, not only try more with her.\r
+\r
+### New\r
+\r
+- A wife on the "strays with your blessing" side asks you before she does anything, one step at a time. Yes lets her; no holds.\r
+- Encyclopedia: the "?" button explains every number in the game.\r
+- "Don't leave me alone": once men bother her while you are out, leaving during service asks her first.\r
+- She cleans up fast after another man when she is hiding it.\r
+- Her breasts have their own soreness.\r
+- Enter, or 1 / 2 / 3, presses a lone "Continue".\r
+- Patreon link on the title screen and in the Support panel.\r
+\r
+### Fixed\r
+\r
+- Browser translation (Chrome, Edge) works again.\r
+- What you expect of her no longer wears off on its own after a couple of weeks.\r
+- Resentment no longer rises from things you could not see.\r
+- She no longer starts what she would refuse if asked.\r
+- She no longer gets stuck in the kitchen, bathhouse, guest room or lodger's room.\r
+- Passing out no longer ends the night; you carry her up.\r
+- Proximity mode shows your own finds and results.\r
+- Patrons outside the taproom no longer ask for drinks.\r
+- "You watched and did nothing" no longer fires when you walked in on her.\r
+- Lodger fixes: the back room and bookings. Sent up to look in, she now rarely ends up in his bed.\r
+- A relative and a patron no longer share a name.\r
+- Hides are a trade good, not a pot ingredient.\r
+- Custom wives keep their look in scene pictures.\r
+- Small wording fixes.\r
+\r
+## [2026-09-30]\r
+\r
+### Pictures\r
+\r
+- Taking her skirt off no longer shows her naked. With her skirt off and her\r
+  top on, the picture shows her top and her panties. Before this, a dress\r
+  with its skirt off drew her in nothing but an apron and panties.\r
+- The same fix for her top: with her top off and her skirt on, the picture\r
+  keeps the skirt.\r
+- About 3,500 new pictures and 900 redone ones of all three wives in their\r
+  outfits with a garment displaced or off: bodice unlaced, top down, top\r
+  off, skirt up, skirt off, panties aside or off, and the common\r
+  combinations. Every outfit now has one for idle, serving, taking orders,\r
+  greeting, cleaning and cooking.\r
+- When a picture for her exact state is missing, the game shows the closest\r
+  one that has her more covered, never one that shows more of her.\r
+\r
+### Other\r
+\r
+- The Discord invite link works again.\r
+\r
+## [2026-09-29]\r
+\r
+### New game\r
+\r
+- A new screen, "What is she like?", replaces the lean pad and the backstory\r
+  questions. Each trait has its own slider, grouped as body and mind, her\r
+  nature, her tastes and her people. A slider left in the middle (Fate) is\r
+  rolled at random. The further you push one toward a side, the surer she\r
+  lands there. Her bio rewrites itself as you move the sliders, so a sharp\r
+  Elena is no longer described as slow. Her character card has a "What you\r
+  chose" line.\r
+- Every wife now has family and friends, taken from her backstory. Saves\r
+  from older versions get a family when loaded.\r
+\r
+### Her family and friends\r
+\r
+- Her relatives and friends who live in town come into the tavern during\r
+  service. They are listed in the room with everyone else.\r
+- Word about the tavern reaches them over days. How fast depends on how much\r
+  the town talks about the house, how far away they live, and whether a man\r
+  who got far with her likes to talk. Once they have heard things, they come\r
+  in to see for themselves.\r
+- With one of her people in the room she refuses most of what she would\r
+  otherwise do with a man. If one of them walks in while she is with a man,\r
+  she stops, covers herself and leaves the floor.\r
+- When you are in the room, a relative arriving, or seeing her with a man or\r
+  undressed, stops the game so you do not miss it.\r
+- You can take her to visit her family in the afternoon. Family in town\r
+  takes the afternoon. For family a day's ride away, the tavern stays shut\r
+  that night.\r
+\r
+### Her own time\r
+\r
+- Some mornings she wakes up wanting sex and reaches for you. What she starts\r
+  with, from holding you to sex, depends on her tastes.\r
+- She reaches for you during the day too: "sit with me", a kiss, "come up\r
+  with me". How you answer changes how she feels about you.\r
+- She can refuse a plain order: come here, go and bathe, wake up. She comes,\r
+  says "in a minute", or says no. She only says no outright when she is fed\r
+  up, angry with you and having a bad day, all at once.\r
+- When you are in the room, she asks before she sits in at cards (go on, one\r
+  hand, or not tonight) or goes upstairs to the lodger, the man renting your\r
+  upstairs room (go on, only so far, or no). When you are not there, she\r
+  goes.\r
+- At night she can get up and go to the lodger, even from your bed while you\r
+  sleep, and she can end the night in his bed. In his bed he may reach for\r
+  her.\r
+- When she is angry enough with you, she sleeps in another room.\r
+- She goes out on her own: to the women in the village, to her family, to\r
+  the clothier, to the healer. She asks first when you are there. The tavern\r
+  loses customers while she is out in the evening.\r
+- When the pantry is short and you have not gone to market, she goes herself\r
+  and buys what your Stock Up amounts call for.\r
+- She plays cards at a patron's table. She pays her way in from her own\r
+  purse, and favors can be bet against gold. When her purse is empty, the\r
+  stake can come from the till.\r
+- She does more without being asked: bathes, lies down, tries on a dress to\r
+  show you, wakes the lodger, offers her own purse when money is short. At\r
+  night she can turn away from you in bed.\r
+- Her body can have had enough for the night: worn out from what she has\r
+  done, satisfied after coming, or sore. Any of these makes her less willing.\r
+  Each climax is harder to reach than the last, and she stops a long act when\r
+  it hurts.\r
+- Advances she does not want wear on her through the night. When she has had\r
+  enough of a man pushing, she gets up and leaves his table.\r
+- She tells you when she does not want a man: a note on the button, "are you\r
+  sure?" before you send her to him, and "not him" when he was the reason she\r
+  said no.\r
+- The first time she does each thing with another man is remembered. You get\r
+  an alert when you see it, and it can come up in the morning and at bedtime.\r
+- She bandages you when you come home hurt.\r
+\r
+### The patrons\r
+\r
+- Every man who comes in has a name. A man who comes for her is in the house\r
+  most nights. A man you throw out stays away for a while, unless he wants\r
+  her enough to come back anyway.\r
+- A man tries only for what he has reason to expect: what the town says about\r
+  her, or what she has done with him before. Strangers no longer grope her on\r
+  sight.\r
+- How a man treats her is down to him: his charm, his temper and his drink. A\r
+  kind man compliments her and tips. A short-tempered drunk is rude.\r
+- Once past groping, a man moves between acts, sometimes back to an earlier\r
+  one, instead of climbing the same ladder every time. He remembers what he\r
+  tried with her.\r
+- New step before sex: he rubs his cock against her. Whether she allows it\r
+  depends on whether she would let him inside her and whether she sees him\r
+  about to push in. Each time a man pushes in, she gets better at seeing it\r
+  coming.\r
+- She can ride a man. When she takes him in herself she climbs on top. When\r
+  he does it, a man who likes to be served lies back and has her ride him.\r
+- With her on top, a second man can take her from behind, so two men can be\r
+  in her at once, with her hands and mouth on up to three more. The people\r
+  list says where each man is, and the picture matches.\r
+- Patrons can have anal sex with her. A man rubbing against her may go for\r
+  her ass instead (more often a man who likes to be served), and so may the\r
+  man behind her in a group. Either way she answers, and a woman who dislikes\r
+  it refuses or throws him out. It is the same step as sex, not one past it.\r
+- When a man pushes past her no, she lets it go or fights. A fight ends with\r
+  him held off, thrown out, backing down, or with trouble for the house.\r
+  Nothing happens against her no.\r
+- At the back room, when the lodger asks for her, and at the foot of the\r
+  stairs, you can let her go but name a limit, such as "not your mouth". She\r
+  still decides for herself once she is in there.\r
+- She can dance beside a man's table for pay, in whatever she has on. He can\r
+  ask, you can dare her, or she can offer when the till is short.\r
+- "Send her up" to the lodger is one button with three errands: look in on\r
+  him, keep him company, or go up as she is right now, dressed or not.\r
+- A man who has come needs time before he can again, and how long depends on\r
+  the man.\r
+- When you have sex with her in front of patrons and men join in, a man who\r
+  wants more looks to you first. Nod, shake your head, or say nothing and he\r
+  asks her. If a man is where you want to be, "Tell him to make room" moves\r
+  him.\r
+- A patron can become her friend. The lodger can stay on as a houseguest.\r
+  You can invite a man back for the next night.\r
+\r
+### The house\r
+\r
+- A kitchen, off the taproom. You and she both cook and brew there, and you\r
+  can talk to her while she cooks. How many portions a pot makes depends on\r
+  the cook's deftness.\r
+- A bathroom with a tub and a privy from day one, so she can wash without\r
+  buying the bathhouse. The door does not lock. Men who have been drinking\r
+  need the privy, and one may walk in on her.\r
+- Service quality: every drink and meal is graded by the server's and the\r
+  cook's skill. Spills, tips and whether a man orders another round follow\r
+  from it, and the night's service moves the house's reputation.\r
+- Skills: hunting, foraging, brewing, cooking and serving, for you and for\r
+  her. They grow with practice. Hers start from her backstory.\r
+- Reputation is no longer a number. The status bar shows what the last man\r
+  said about the house, or "not sure". A man you serve may tell you what he\r
+  has heard.\r
+- Fame spreads with the men who travel. Advertising brings more of them in.\r
+- Weather: each day has its own weather. Fewer men come in when it is bad,\r
+  and lines that mention the weather match it.\r
+- Furnishing the back room costs 200g (was 30g). The grimoire, the book that\r
+  starts magic, is found the first time you step in, furnished or not.\r
+- The debt collector asks for you, not her. If you are out, he comes back\r
+  after you return.\r
+\r
+### Foraging, potions and trade\r
+\r
+- Going out: you can forage for herbs and hunt. The best hours are around\r
+  dusk, while she works the floor. A hunt can hurt you, and wounds heal\r
+  overnight.\r
+- Brewing works like alchemy. Every herb has up to four effects, such as\r
+  restoring energy or healing a wound. An effect ends up in the potion when\r
+  two things in the pot share it. You learn what an herb does by tasting it,\r
+  by brewing with it, or from a page bought off a traveller. You can also\r
+  pick the effect you want and the bench fills the pot for you. A brew takes\r
+  time at the bench.\r
+- Potions are stronger, and the label says how long they last. One unit is a\r
+  strong dose, about two of the ordinary thing: a befuddling potion is two\r
+  and a half cups of wine per unit. Some effects land at once, some over half\r
+  an hour, and some build, hold and wear off.\r
+- You can drink a potion, offer it to someone, or slip it into a drink.\r
+- Selling: in the kitchen you pick what is for sale and set one price\r
+  (cheap, fair or dear), and men with a reason to want it buy it. Some\r
+  potions you can only sell in person, and some never go on the shelf.\r
+  Selling those gets you a reputation.\r
+- The shelf has limited room, herbs wilt overnight, and too much of one thing\r
+  sells slower and cheaper.\r
+- Men with a pack are traders. The trade screen shows his pack, what he\r
+  would buy from you, the running balance and a haggle.\r
+\r
+### Magic\r
+\r
+- Two new workings (spells) in the grimoire. Kindle / Quell raises or lowers\r
+  her arousal for a few hours. Heartsight tells you, in words, how open and\r
+  confident she seems, how open and confident she really is, and which way\r
+  she is drifting.\r
+- Workings on her openness and confidence are stronger. Before, one at full\r
+  strength moved her less than a few cups of wine did.\r
+- Assay the Purse, which shows how much coin each patron carries, has its\r
+  own button beside Magic and the A key during service.\r
+\r
+### Screen and pictures\r
+\r
+- New art for all three wives. The back room is drawn as a lounge instead of\r
+  the bar. The bathhouse is stone and wood, and she is in the water only when\r
+  she bathes. Scenes with more than one man are drawn as group pictures.\r
+- If you draw pictures on your own machine, the image backend now uses the\r
+  WAI-illustrious-SDXL v17 model (was v12): cleaner shading, fewer broken\r
+  hands, the same style. Pictures you already have still show. Only new ones\r
+  use it. Setup is in docs/comfyui-setup.md.\r
+- "What's New" opens the first time you load a new version, wherever you\r
+  land, including straight back into a game.\r
+- A ♡ in the game header opens Support Wayward: Discord, itch.io and\r
+  SubscribeStar. The menu (☰ / Esc) has it too, with the Changelog.\r
+- Away from the house you can wait 1, 5 or 15 minutes (keys 1, 2, 3), the\r
+  same as in the taproom.\r
+\r
+### Fixed\r
+\r
+- No wife could ever leave you. The talk where she says she is leaving was\r
+  cleared the same night it came up.\r
+- She came out of the back room or a room upstairs naked and covered in a\r
+  man's come, even a modest wife who lies about it at bedtime. Unless you\r
+  sent her, she now cleans up and gets dressed before she opens the door.\r
+- The back room could only be used once a day.\r
+- She got stuck in the back room or the bathhouse when a patron sat down in\r
+  there.\r
+- If the day ended with the popup for a taproom event still open, she could\r
+  stay in the bedroom for days. Loading such a save fixes it.\r
+- Fitting out the upstairs room wiped the rest of the house: a bathhouse\r
+  bought first was gone, and the back room counted as already cleaned, so\r
+  the grimoire under its boards was never found. A save that was hit gets\r
+  its back room and the grimoire back. A lost bathhouse cannot be told apart\r
+  from one never bought, so it stays lost.\r
+- She made the first move with patrons too often. She does it less now.\r
+- A wife with the highest loyalty could be worn down like any other. Now a\r
+  man's kindness moves her less, and she fights harder against a man who\r
+  pushes past her no.\r
+- A wife who likes being watched ignored how crowded the room was from day\r
+  one. A crowd still holds her back, just less than it does other wives.\r
+- When she took the lead in bed with you, every act ended up as rough sex.\r
+  Now it follows her tastes: a dominant wife gets on top, and a submissive\r
+  one asks you instead.\r
+- A wife with libido 97 came 52 times in 
