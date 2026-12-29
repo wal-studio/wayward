@@ -1,11 +1,11 @@
 # index 전체 소스 구조 분석
 
 ## 원본
-- SHA-256: 9f7fcec996cfcf63b000a0c298ea668c6b1c45da2d19e8e54e56fbc1bb68a4f6
-- UTF-8 bytes: 5,796,512
-- characters: 4,843,870
+- SHA-256: 6896b338ce8c49b895bc75e6574a033baf4ce6e717e7bc1141044dfcdf5870f1
+- UTF-8 bytes: 5,796,527
+- characters: 4,843,885
 - lines: 1,179
-- max single line: 657,209 chars (line 94)
+- max single line: 657,206 chars (line 94)
 
 ## UI HTML
 - body chars: 193

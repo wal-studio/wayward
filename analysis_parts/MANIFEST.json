@@ -1,8 +1,8 @@
 {
   "source": "index.html",
-  "sha256": "9f7fcec996cfcf63b000a0c298ea668c6b1c45da2d19e8e54e56fbc1bb68a4f6",
-  "bytes_utf8": 5796512,
-  "chars": 4843870,
+  "sha256": "6896b338ce8c49b895bc75e6574a033baf4ce6e717e7bc1141044dfcdf5870f1",
+  "bytes_utf8": 5796527,
+  "chars": 4843885,
   "lines": 1179,
   "chunk_chars": 80000,
   "parts": [
@@ -369,11 +369,11 @@
     {
       "name": "index.part061.txt",
       "char_start": 4800001,
-      "char_end": 4843870,
-      "chars": 43870
+      "char_end": 4843885,
+      "chars": 43885
     }
   ],
-  "max_line_chars": 657209,
+  "max_line_chars": 657206,
   "max_line_number": 94,
   "html": {
     "body_chars": 193,
@@ -534,7 +534,7 @@
       },
       {
         "attrs": " type=\"module\" crossorigin",
-        "chars": 4762953
+        "chars": 4762968
       }
     ],
     "named_function_count": 7737,
